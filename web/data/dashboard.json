@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:48:47",
+  "generated_at": "2026-12-23T20:06:58",
   "mock": false,
   "weights": {
     "below_ma": 0.2,
@@ -25,10 +25,26 @@
         "pricing_power": 5,
         "competitiveness": 5,
         "news_reliability": 5,
-        "news": [],
+        "news": [
+          {
+            "title": "台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 產業 - 工商時報",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5elRFMTVjU1YzNURmQUVtRzZVd0NWN190NkE2M0VWZ053elFuVzFpU3NQc1U5OWFxWmM5Yl9IUEsxS1JJZHpwbFFxQ0xlaEJ4Zm5aT2JvMy1aalVxUzJF?oc=5",
+            "published": "Mon, 21 Dec 2026 10:03:00 GMT"
+          },
+          {
+            "title": "台積內部人買股…看多訊號 - 經濟日報",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tWUtzX0U1cnVBV1YwTGhFZF83NlpXUDRuZ2xPQjJ1cVB2bUFFRHJ1NTNQVkpJd25PT1NzVDdWd3d0c2x4eUhTRGNtZ1JQTER1YjM4UTAzYjdqTmx50gFiQVVfeXFMT1ZpVEVPM3ZnZEdQTHRJUUtZWFYwMW4tZTBpcXg4dHVCeWZsTnU1ZlFKNVROVkhaMFZkclpTSjdxVW5MQ2pPSHFVcVNSN2dZMC1lWkZNTzJyMDhZZF9wa1FLLXc?oc=5",
+            "published": "Wed, 23 Dec 2026 18:52:54 GMT"
+          },
+          {
+            "title": "台積電跌破五日線！美晶片管制＋OpenAI大砍硬體支出衝擊 分析師：2000元有撐 - Yahoo股市",
+            "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPM0RZQzdCekJRa3RGMzlWanVjWHl6bDMydkVGNGJrVlU0cWNjMTlTYmtheUUxSjVFQkZ5TlFCQzc1cUNmb3ktSXA4YlhJbFNlQjQ1V0J6OGdYWUdXUUVaalExTGppaVRyaDFJZGd3VlVaZnM5T0lhelZTR29EMjJ4UkVUZm9mMW5EWGdKd3R0NFVkc2w0cDNFNXdKYTZqLXp4MUFvSHE5clFoRGdRMjI1Ny1PNUdSN3RWb0x6SEwzR3Y4WTJlVWh3VG5Rcmw0UGtvX251c2RtRkU3ZnJORWlrVWRBYzNFdWIyWkNMcktqRHM2TVlhQVNTT0I1WGt3bGlqM1AxQnBWZDlacnRiT24zQ3dldTBET3lYbExxbW52amVzOVpTTmtCOVRmN0VuREY4TFVkc3dJWXNwNk92b05mZFh0MjhaWjNCdEh5U0VpeTRLa3ROblJFM1BIWlpkOVBuMGFXN2lBTXRaQVFXUU5HSjhSSjdpODBRTTRWby1jTFNyQVU3ZUtqZ1BVbEJiQlkxa1NjcUpkYVM5Q2hSNGNqR0c4a3lDY004ZHp1Y2xiTjNFa0E5UU8tNnlDZHZiRi03dGk4cFVDSEVsRUk4YmllSk5R?oc=5",
+            "published": "Wed, 23 Dec 2026 01:22:17 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.5,
-          "near_main_support": 1.0,
+          "below_ma": 0.333,
+          "near_main_support": 0.761,
           "not_overextended": 1.0,
           "margin_reduction": 0.963,
           "forward_pe_vs_peers": 0.718,
@@ -36,29 +52,27 @@
           "competitiveness": 1.0,
           "news_reliability": 1.0
         },
-        "score": 0.8522,
+        "score": 0.795,
         "rank": 1,
         "ma": {
-          "5": 2124.0,
-          "10": 2081.0,
-          "20": 2148.5,
-          "60": 2286.167,
-          "120": 2344.0,
-          "240": 2182.708
+          "5": 2115.0,
+          "10": 2086.5,
+          "20": 2152.75,
+          "60": 2293.0,
+          "120": 2347.667,
+          "240": 2180.396
         },
         "below_ma": [
-          5,
-          10,
           20,
           60,
           120,
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 2.23,
-        "dist_to_support_pct": -0.29,
+        "drop_pct": 7.25,
+        "dist_to_support_pct": 3.58,
         "support": 2070.95,
-        "ret_60d": -16.57,
+        "ret_60d": -13.33,
         "margin_change": -2982.0,
         "margin_change_pct": -9.63
       },
@@ -69,43 +83,56 @@
         "price": 3510.0,
         "change_pct": null,
         "currency": "TWD",
-        "forward_pe": 22.693697,
+        "forward_pe": 22.694197,
         "pricing_power": 4,
         "competitiveness": 5,
         "news_reliability": 5,
-        "news": [],
+        "news": [
+          {
+            "title": "野村看好聯發科卻砍目標價800元背後原因跟TPU出貨有關- 證券 - 工商時報",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Pd294b0E1ZHFmanB4T3cyVm51R25NRzFXZ04yQ3RRUVI4TFJ3U3dJVGthenZqQ2tnMnRNaHZPZmZYT1VrcmdYYmdPdXR0WkJYck1iZDlSdkZpZGlEX1pz?oc=5",
+            "published": "Mon, 21 Dec 2026 06:49:00 GMT"
+          },
+          {
+            "title": "昨天追高今1張最慘虧掉40萬元！聯發科盤中跌逾6% 分析師：別接刀 - Yahoo股市",
+            "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQdURVbXlXLS04NmljUWZrUkhHTk43VktyaEJseDlwY29PNlRLbTV4bVp5N3Z4R2pWMGttdFRwNnFWNnhUbExReXJHMnA3anluaURDVV9lWVhIdVVIcHBuQzhwQmJJX1d0T1FNXzZ0UjJGMmVGNDUxN19hWWhVbDBGVGNCSGN5RWdFNkZ5WGVyYU1mZlFOekthZm8xOVpFVEkzTnZ4cXE2UW9WckUwdzhROG8zLVJJaEFudFpzVHo1c2x2aGZVYng1b2hYcmI2LW9tWjdUdzNUWlJYa3NmbnhzRHhwdTJsQVpIT2p5LVF1ZmZBanNFSWxxTzQ2SnRObnhsT3lMeEFaVm1PRjV4bHJ0bDRkdUgtTzB1U2dNY1BqYUVLOE1XbnJUZUFhWldVTHlyeWZMWmZ1TWJ4Q19fYmRlRDA4N2tNdFREQ3FxV2VKSERpNHNUQ1kzR0EwUzlWODRwcThmLWJoMVFxQ1RuWmRwT3VMckdobnhDdS1wTGd6Z293OUNoVTZQTThWTEZvTlNWM2tDSmRBNlpsV3BXN3NJRmVjYndvdw?oc=5",
+            "published": "Wed, 23 Dec 2026 04:03:36 GMT"
+          },
+          {
+            "title": "聯發科明年有望發公司債 後續再評估永續債 - 自由財經",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wRE0zVWtjN0pKdEN1NUZIZ0tTRllzX0ZaQ1VXMktIcWt0V1c5SjRZOUxDQ3VPQW56Nll3OTNMYWgwekF5elpCVkU5YmdZei15UjRSTmpETVpjV0tlSEVR0gFkQVVfeXFMTUh5YTdXdUxfY1ZLU2lYZ1ZiNVZDZGdja2stYjBPQVk5NkRCYWdnRmdnWndGVGp0SU52OHJOT0g0NGd0MnpWUFFlZ3JtRGpNZ1h3ODJkUjlCQ3FpaGpiQS1YMWVUUA?oc=5",
+            "published": "Wed, 23 Dec 2026 06:42:39 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.417,
-          "near_main_support": 1.0,
-          "not_overextended": 1.0,
+          "below_ma": 0.167,
+          "near_main_support": 0.633,
+          "not_overextended": 0.991,
           "margin_reduction": 1.0,
           "forward_pe_vs_peers": 0.212,
           "pricing_power": 0.8,
           "competitiveness": 1.0,
           "news_reliability": 1.0
         },
-        "score": 0.7351,
+        "score": 0.648,
         "rank": 2,
         "ma": {
           "5": 3662.0,
-          "10": 3590.5,
-          "20": 3716.0,
-          "60": 4002.5,
-          "120": 4042.75,
-          "240": 3286.458
+          "10": 3600.0,
+          "20": 3722.75,
+          "60": 4032.083,
+          "120": 4049.625,
+          "240": 3277.604
         },
         "below_ma": [
-          5,
-          10,
-          20,
           60,
           120
         ],
         "sharp_drop": false,
-        "drop_pct": 0.0,
-        "dist_to_support_pct": -0.73,
+        "drop_pct": 11.18,
+        "dist_to_support_pct": 5.5,
         "support": 3535.65,
-        "ret_60d": -28.51,
+        "ret_60d": -29.42,
         "margin_change": -1410.0,
         "margin_change_pct": -11.82
       },
@@ -120,39 +147,53 @@
         "pricing_power": 3,
         "competitiveness": 4,
         "news_reliability": 4,
-        "news": [],
+        "news": [
+          {
+            "title": "打破「工程師技術強就升主管」的迷思！聯詠科技如何透過「備位人才計畫」，讓國內備位率一年內提升超過２０%？ - 天下學習Cheers快樂工作人",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zVTZ3Z3pzLU9YQWtFZ0wtY1hjaU1BTWhud3IxWTRhcHI3bEplM3Y2dktxVjc3NGpWY044V2hiazFHc19nc0VSZDNaMUhYNXBPdFhxcDhfV3FybTJMbGNfYVJnLU5jZDBlekVr?oc=5",
+            "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "《自營商買超28-20》嘉 基(20)、聯 詠(29)、神基(107) - 富聯網",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRS1URWIydkZkbF9vb1JRUE9peGJXX0FqLV9qOGhua2g3YlZpekt0NkJ2UDNydGxabkg2QnZoV1FmeUJ6NnYybXgyNFJpTmZxNThmY1hCdzIxaVdGaGQyU2tHTEsyS2F6MGpPMml6Z08xU2c5ZUw0bU1PTFQxZHFlUkQ1NmhXVzhq?oc=5",
+            "published": "Wed, 23 Dec 2026 08:39:00 GMT"
+          },
+          {
+            "title": "聯詠營收成長，淨利卻下滑，問題出在哪？ - 口袋證券",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44MmkyTnNyNmtYckpVSUNwdDcwVkdtcjd1TWt0QmRabmJVZDllc1puTjRuT2Q5RF9lU055dm9zRnRJLUhmeldsNW16WDRhMVYzOVhUenNjNnF5QkdMOVU5UmJMQlVqUQ?oc=5",
+            "published": "Wed, 04 Nov 2026 08:00:00 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.417,
-          "near_main_support": 0.747,
-          "not_overextended": 1.0,
+          "below_ma": 0.25,
+          "near_main_support": 0.644,
+          "not_overextended": 0.969,
           "margin_reduction": 0.0,
           "forward_pe_vs_peers": 0.783,
           "pricing_power": 0.6,
           "competitiveness": 0.8,
           "news_reliability": 0.8
         },
-        "score": 0.5754,
+        "score": 0.5302,
         "rank": 3,
         "ma": {
-          "5": 440.8,
-          "10": 437.2,
-          "20": 442.75,
-          "60": 496.275,
-          "120": 511.296,
-          "240": 467.694
+          "5": 438.9,
+          "10": 437.25,
+          "20": 442.2,
+          "60": 498.017,
+          "120": 512.125,
+          "240": 467.423
         },
         "below_ma": [
-          5,
-          20,
           60,
           120,
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 2.21,
-        "dist_to_support_pct": 3.8,
+        "drop_pct": 4.22,
+        "dist_to_support_pct": 5.34,
         "support": 422.435,
-        "ret_60d": -18.8,
+        "ret_60d": -18.05,
         "margin_change": 292.0,
         "margin_change_pct": 16.83
       },
@@ -170,83 +211,35 @@
         "news": [],
         "factors": {
           "below_ma": 0.0,
-          "near_main_support": 0.745,
-          "not_overextended": 0.041,
+          "near_main_support": 0.794,
+          "not_overextended": 0.018,
           "margin_reduction": 0.0,
           "forward_pe_vs_peers": 0.282,
           "pricing_power": 0.6,
           "competitiveness": 0.8,
           "news_reliability": 0.8
         },
-        "score": 0.3688,
+        "score": 0.3725,
         "rank": 4,
         "ma": {
-          "5": 772.4,
-          "10": 715.4,
-          "20": 718.3,
-          "60": 739.683,
-          "120": 738.092,
-          "240": 644.56
+          "5": 735.0,
+          "10": 700.9,
+          "20": 710.45,
+          "60": 737.9,
+          "120": 737.867,
+          "240": 643.017
         },
         "below_ma": [],
         "sharp_drop": false,
-        "drop_pct": 27.95,
-        "dist_to_support_pct": 3.82,
+        "drop_pct": 35.14,
+        "dist_to_support_pct": 3.09,
         "support": 824.5,
-        "ret_60d": 12.63,
+        "ret_60d": 13.48,
         "margin_change": 845.0,
         "margin_change_pct": 42.72
       }
     ],
     "台股_記憶體": [
-      {
-        "ticker": "2344.TW",
-        "name": "華邦電",
-        "google": "https://www.google.com/search?q=%E8%8F%AF%E9%82%A6%E9%9B%BB%20%E8%82%A1%E7%A5%A8",
-        "price": 100.0,
-        "change_pct": null,
-        "currency": "TWD",
-        "forward_pe": 2.098105,
-        "pricing_power": 2,
-        "competitiveness": 3,
-        "news_reliability": 4,
-        "news": [],
-        "factors": {
-          "below_ma": 0.5,
-          "near_main_support": 1.0,
-          "not_overextended": 1.0,
-          "margin_reduction": 0.0,
-          "forward_pe_vs_peers": 0.86,
-          "pricing_power": 0.4,
-          "competitiveness": 0.6,
-          "news_reliability": 0.8
-        },
-        "score": 0.569,
-        "rank": 1,
-        "ma": {
-          "5": 104.3,
-          "10": 102.39,
-          "20": 107.77,
-          "60": 133.568,
-          "120": 151.626,
-          "240": 136.813
-        },
-        "below_ma": [
-          5,
-          10,
-          20,
-          60,
-          120,
-          240
-        ],
-        "sharp_drop": false,
-        "drop_pct": -2.44,
-        "dist_to_support_pct": -8.36,
-        "support": 109.125,
-        "ret_60d": -42.53,
-        "margin_change": 5307.0,
-        "margin_change_pct": 7.08
-      },
       {
         "ticker": "2408.TW",
         "name": "南亞科",
@@ -258,7 +251,23 @@
         "pricing_power": 2,
         "competitiveness": 3,
         "news_reliability": 4,
-        "news": [],
+        "news": [
+          {
+            "title": "記憶體又跌！愛普殺破5%挾南亞科、力成、晶豪科齊跌2% 「這檔」有望逆勢連7漲37.7% - Yahoo股市",
+            "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNaVFGSHJwWk9WRmFLMUhkZ3podC03dFRCUGVFM2t1bm5uRHpMTDczekNUSmRvUUZHR3Jxam5YUWRCZlVjb2VESHJoUHZBVl9KWGFPb2NCSlQ1allqNVlFT2g1bVdxb2dXVUhCVVZDT1AzeC1IMzJHbFZTTVFfcTJORm1KaVJiMTlyY2pqYUJpM2ZGcmNxc2E5UzRkWGJlaFdqUk9DTGllUGdoUmNOLWlXcUc5TGpCNEpnRDFSdlNsWGNDX2ZBd2F4bUZrWDNucm5NaW4xMDJlODdSaG9Ud3loamxZcm0tdFJHT0ZZM1BlUG1ja0I5SmRqZXVxN0xjSG1xbkdkMm1CbmU1OVUzb29JbnZxb0diNkRicnpTbUVFNW01eWpLY3lJQlNVZ29zNkhwdFA2LThBZC1Dek8ybVYySTRqNlp2YUFLZ2lMOVFvM0VNTFk?oc=5",
+            "published": "Wed, 23 Dec 2026 02:13:18 GMT"
+          },
+          {
+            "title": "南亞科取得機器設備一批，計約18.25億元 - 台視全球資訊網",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXBmZUpHUEN5YTFEWEIxS1ExcXZXb0V3clUzTGkwYW1FQkd5NUV2QUtfMV94MnJxUVpweks1Nkl2TG5IZTltU0hYZFJVU2NYeEN6bG1pMGl1bEVncDdqbHRMalNjWlNQc2IxTmN3Y0VPQmJnT0N1SHhpWjJuT053X0JYOUctMEVRSy1xTG9GTmZSZWRYMmNkek1MRzc?oc=5",
+            "published": "Wed, 23 Dec 2026 03:03:56 GMT"
+          },
+          {
+            "title": "AI記憶體行情大分流！南亞科、華邦電翻黑，創見、宇瞻抗跌 - 聚財網",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yVjcwMGk0aTQzeTdsX2ZUNEY5d2d4NjNmZUtKOG5oZHRWX1JPaHM2a2ZpcEFnUEJRdEZ0dWpJbmFlRXFsTGFEaXZVUko?oc=5",
+            "published": "Wed, 23 Dec 2026 04:08:50 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.5,
           "near_main_support": 1.0,
@@ -270,14 +279,14 @@
           "news_reliability": 0.8
         },
         "score": 0.5664,
-        "rank": 2,
+        "rank": 1,
         "ma": {
-          "5": 294.2,
-          "10": 296.4,
-          "20": 317.375,
-          "60": 386.125,
-          "120": 426.9,
-          "240": 354.954
+          "5": 298.9,
+          "10": 300.2,
+          "20": 317.475,
+          "60": 389.9,
+          "120": 428.104,
+          "240": 354.59
         },
         "below_ma": [
           5,
@@ -288,12 +297,75 @@
           240
         ],
         "sharp_drop": false,
-        "drop_pct": -7.83,
-        "dist_to_support_pct": -41.59,
+        "drop_pct": 3.59,
+        "dist_to_support_pct": -39.05,
         "support": 473.36,
-        "ret_60d": -45.36,
+        "ret_60d": -42.64,
         "margin_change": -114.0,
         "margin_change_pct": -0.28
+      },
+      {
+        "ticker": "2344.TW",
+        "name": "華邦電",
+        "google": "https://www.google.com/search?q=%E8%8F%AF%E9%82%A6%E9%9B%BB%20%E8%82%A1%E7%A5%A8",
+        "price": 100.0,
+        "change_pct": null,
+        "currency": "TWD",
+        "forward_pe": 2.098105,
+        "pricing_power": 2,
+        "competitiveness": 3,
+        "news_reliability": 4,
+        "news": [
+          {
+            "title": "半導體老將王其國寫人生傳奇 為華邦奠基、助力晶走出500億元債務危機 - 經濟日報",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnRnJLWnEyZU5rYTNrYW5GdUlpSl9mUGZfaUVGdV8tRmsxU1VtTmEtdDE5aGNsWGwyUEtWdzZ0NThJR3BxbFhmTTFYcERBTGI2MFVkVGVQZUFTQdIBX0FVX3lxTE9yM2VlVzducUZ0X0pKQnM3WkNLeXVLQkpZcHI4UUQzT180NWpjTjFDZUxZUVQzRkg2eFM2dEl4aDR4Q2FMeFdzWDdWNEpTMnZJS3NFYlltWFZCUlUyUl9J?oc=5",
+            "published": "Tue, 22 Dec 2026 07:49:35 GMT"
+          },
+          {
+            "title": "群聯、華邦電還能買？ 郭哲榮喊「弱中透強」 看好記憶體等4族群8檔 - 工商時報",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RN2FyQ1dUdFNWYlR4RTZqMFBpYVBBM2tmWFlrWmRac0ZKMVRLTnBjV2JWYnZUVWNJeWVFaWNLV0ZObU5SWm5FLVFNQ21yNVF2OWNlcEtyOUw4alB5MjJj?oc=5",
+            "published": "Tue, 22 Dec 2026 07:04:00 GMT"
+          },
+          {
+            "title": "AI記憶體行情大分流！南亞科、華邦電翻黑，創見、宇瞻抗跌 - 聚財網",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yVjcwMGk0aTQzeTdsX2ZUNEY5d2d4NjNmZUtKOG5oZHRWX1JPaHM2a2ZpcEFnUEJRdEZ0dWpJbmFlRXFsTGFEaXZVUko?oc=5",
+            "published": "Wed, 23 Dec 2026 04:08:50 GMT"
+          }
+        ],
+        "factors": {
+          "below_ma": 0.417,
+          "near_main_support": 1.0,
+          "not_overextended": 1.0,
+          "margin_reduction": 0.0,
+          "forward_pe_vs_peers": 0.86,
+          "pricing_power": 0.4,
+          "competitiveness": 0.6,
+          "news_reliability": 0.8
+        },
+        "score": 0.5523,
+        "rank": 2,
+        "ma": {
+          "5": 104.8,
+          "10": 103.29,
+          "20": 107.495,
+          "60": 134.76,
+          "120": 152.376,
+          "240": 136.715
+        },
+        "below_ma": [
+          5,
+          20,
+          60,
+          120,
+          240
+        ],
+        "sharp_drop": false,
+        "drop_pct": 11.23,
+        "dist_to_support_pct": -4.7,
+        "support": 109.125,
+        "ret_60d": -39.36,
+        "margin_change": 5307.0,
+        "margin_change_pct": 7.08
       },
       {
         "ticker": "2451.TW",
@@ -306,33 +378,49 @@
         "pricing_power": 2,
         "competitiveness": 3,
         "news_reliability": 3,
-        "news": [],
+        "news": [
+          {
+            "title": "創見連續20年入選台灣25大國際品牌品牌價值成長38%居冠| 全球中央 - 中央社 CNA",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84cXhyZ25KdXBBeXJjYkNucDdFT0YwVVJUektMNmVwS2tKeWw1dnVqcjk2WkFHbmt2ZE8tWW4zZTJ2RnJlSHFmdWlpZlVWQlZOZC04d3hjU2NuRnN4RzhQR19HanRvUQ?oc=5",
+            "published": "Tue, 22 Dec 2026 11:48:00 GMT"
+          },
+          {
+            "title": "焦點股》創見：高股息ETF納成分股 逆勢勁揚 - 自由財經",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xaENpdWE1ODhyNnN6R2EzREpoTDd3ZlFMTWFkeE5RWGdpVE9IeDljc01lSHQxSDZ2SnAtVjRFUVZUTjVWeVAzS1kzRjZvN3VPR3lQbmxDMmUyRmVyRlU00gFkQVVfeXFMTkNTaVhCdk5wZDFFczFuTDNMTlZtY3FVVVI3V21aejdDSThmNFlDV0NUUEpqQXk5LUdLVzNXdVpxd2VUVTJhc3hjRUpPT2RfV0h3Zl83cnB0OGpaUlBNU2o2dW5UNw?oc=5",
+            "published": "Wed, 23 Dec 2026 02:55:33 GMT"
+          },
+          {
+            "title": "創見、矽格 四檔剽悍 - 經濟日報",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HQXVSbGdJeUNYdTVReG5jYmpKSmxQSDFJazk3MW43VEFtVllVYjFYRlJQSTNsalFheC1KY1ZPejZlUHp4dzVEQkloQnF0TjBTeXpBY2ZxM0hGd9IBX0FVX3lxTFByVnh5cGtIaHNBVi12TkZFZE12V01nMVl5S3B2Z01rUVNXS2l4M081dU02eGQtemRWSVFyejZKbXhpYURZa2xEY3BkQ21GN0VpMUs5VEpJeWFMZm92R1pV?oc=5",
+            "published": "Tue, 22 Dec 2026 15:44:48 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.0,
-          "near_main_support": 0.524,
-          "not_overextended": 0.034,
+          "near_main_support": 0.622,
+          "not_overextended": 0.039,
           "margin_reduction": 1.0,
           "forward_pe_vs_peers": 0.185,
           "pricing_power": 0.4,
           "competitiveness": 0.6,
           "news_reliability": 0.6
         },
-        "score": 0.4118,
+        "score": 0.4219,
         "rank": 3,
         "ma": {
-          "5": 276.9,
-          "10": 251.25,
-          "20": 244.275,
-          "60": 255.958,
-          "120": 266.421,
-          "240": 265.39
+          "5": 266.7,
+          "10": 244.3,
+          "20": 241.175,
+          "60": 255.842,
+          "120": 266.079,
+          "240": 264.921
         },
         "below_ma": [],
         "sharp_drop": false,
-        "drop_pct": 21.21,
-        "dist_to_support_pct": 7.14,
+        "drop_pct": 31.28,
+        "dist_to_support_pct": 5.67,
         "support": 272.085,
-        "ret_60d": 1.92,
+        "ret_60d": 1.05,
         "margin_change": -1012.0,
         "margin_change_pct": -25.38
       },
@@ -347,7 +435,23 @@
         "pricing_power": 3,
         "competitiveness": 4,
         "news_reliability": 4,
-        "news": [],
+        "news": [
+          {
+            "title": "不只賣SSD！群聯搶攻後量子資安商機 國際大廠已展開測試、再拓IP授權新財源 - 鏡報",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5taTNzWndlMExMX280Ny1VekpGcXg1M2loZ1hzcXNjQmpYaWtMbnVMOTAtSEhfYnpQWl82aGNOMzVwUXNwbWMzWkRFQ0JreXFCSGg4?oc=5",
+            "published": "Mon, 21 Dec 2026 06:39:00 GMT"
+          },
+          {
+            "title": "群聯、華邦電還能買？ 郭哲榮喊「弱中透強」 看好記憶體等4族群8檔 - 工商時報",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RN2FyQ1dUdFNWYlR4RTZqMFBpYVBBM2tmWFlrWmRac0ZKMVRLTnBjV2JWYnZUVWNJeWVFaWNLV0ZObU5SWm5FLVFNQ21yNVF2OWNlcEtyOUw4alB5MjJj?oc=5",
+            "published": "Tue, 22 Dec 2026 07:04:00 GMT"
+          },
+          {
+            "title": "SSD 價格鬆動、DRAM 仍搶貨！記憶體股逆勢走強 宜鼎觸漲停、群聯戰月線 - 經濟日報",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIa1g3VUlCdDdVRjRyTGpWRTh4emFnVkxJOFRxTmxHekRZa2pMUExlSU5YRm80REZ1LVh2THAxaGhpNEpfclpLcUFvakhMaGxrMDRpTkVEUVhRUdIBX0FVX3lxTE1Ca3VUUXRvX011Z2ZFWnJGN2RSQUZrQ05SeU5zZGRMNDNaZU9vcG1sTzE3ZmpJSzVsT0ZIRzh1NU1weWJVWlB0NmFUdWtvVHBYTUxVb0p0Z05IdUlLTFQ0?oc=5",
+            "published": "Mon, 21 Dec 2026 08:00:00 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.333,
           "near_main_support": 0.0,
@@ -362,11 +466,11 @@
         "rank": 4,
         "ma": {
           "5": 1551.0,
-          "10": 1543.5,
-          "20": 1631.5,
-          "60": 1749.417,
-          "120": 1883.417,
-          "240": 1957.292
+          "10": 1552.0,
+          "20": 1627.75,
+          "60": 1758.833,
+          "120": 1889.333,
+          "240": 1956.25
         },
         "below_ma": [
           20,
@@ -375,10 +479,10 @@
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 0.0,
-        "dist_to_support_pct": 21.84,
+        "drop_pct": 12.68,
+        "dist_to_support_pct": 24.96,
         "support": 1280.4,
-        "ret_60d": -26.24,
+        "ret_60d": -24.71,
         "margin_change": -115.0,
         "margin_change_pct": -1.6
       }
@@ -388,16 +492,32 @@
         "ticker": "00982A.TW",
         "name": "群益台灣精選強棒(主動)",
         "google": "https://www.google.com/search?q=%E7%BE%A4%E7%9B%8A%E5%8F%B0%E7%81%A3%E7%B2%BE%E9%81%B8%E5%BC%B7%E6%A3%92%28%E4%B8%BB%E5%8B%95%29%20%E8%82%A1%E7%A5%A8",
-        "price": 14.97,
+        "price": 15.84,
         "change_pct": null,
         "currency": "TWD",
         "forward_pe": null,
         "pricing_power": 0,
         "competitiveness": 0,
         "news_reliability": 3,
-        "news": [],
+        "news": [
+          {
+            "title": "群益台灣精選強棒主動式ETF基金 - 鉅亨網",
+            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaTNoeEUxbzZPcEtYXy1Mb09rZnhMOG41eTBOZGNNc2tObGxvM3JGdkxCTWdaTC1VX2F0aDdwM2Z4d1J3aHBvaTdaV3Z6djlBOEZRYl82OWZoWk9YbTdfOGlHY1g3aVh6cExRTXRUUk1wRkpybzlnMHM0NzBnYnBReVZaMU1NSXo0bTc4Z0Z3SHZYcjByTDloTm8zYVpnMHQ2RWkxMEh2dGY5aUZSV181ZC1kS1JDcHQ4YWNFb0pZOGZkTjMwMzBWMkJ4cWVNemFIY2tONlNNWHZtTklWaDBwQUx4WHB2cXZuQmJac3kzOHhRck1YRnhVLURKcmNyNGwxcEZkag?oc=5",
+            "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "主動群益台灣強棒-ETF基本資料 - MoneyDJ理財網",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HMFNsQlpiR2tEVWVsR0pMXzBOallSMHRtS1NFQjVHUm13SDROdWJqWkhJcWJkU0o2OWp0bTB1bWpqWVZwN0xsOWlLT216dExVQm9tSm13ejJSS3lfeHFPUzdteFlTNmZTam1XbDNodEdSVDFKdzZvdGZBMWdYdw?oc=5",
+            "published": "Sat, 16 May 2026 07:39:15 GMT"
+          },
+          {
+            "title": "12/2 00878(國泰永續高股息) 持股異動｜刪除 2 檔-ETF股長 - CMoney投資網誌",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMmtlenNKeGMwdC1EN2I3eDBnRHAtLWNHRFJwZ1BVblJKa3hDZERPVXdhbmhXRU51U1NvUEZrOE5wT3FWXzFKUGx1c041dENhczNDWDVMQkI5MGJwNmZQNG1DWjFxc2NlNElxLVZHakJmckp6b2VrYmdlUFRPYXpKeg?oc=5",
+            "published": "Wed, 16 Dec 2026 10:53:50 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.5,
+          "below_ma": 0.333,
           "near_main_support": 1.0,
           "not_overextended": 1.0,
           "margin_reduction": 0.954,
@@ -406,29 +526,27 @@
           "competitiveness": 0.0,
           "news_reliability": 0.6
         },
-        "score": 0.4981,
+        "score": 0.4648,
         "rank": 1,
         "ma": {
-          "5": 15.596,
-          "10": 15.466,
-          "20": 16.011,
-          "60": 19.041,
-          "120": 20.789,
-          "240": 19.822
+          "5": 15.518,
+          "10": 15.608,
+          "20": 16.071,
+          "60": 19.176,
+          "120": 20.87,
+          "240": 19.818
         },
         "below_ma": [
-          5,
-          10,
           20,
           60,
           120,
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 2.67,
-        "dist_to_support_pct": -13.73,
+        "drop_pct": 6.38,
+        "dist_to_support_pct": -8.72,
         "support": 17.353,
-        "ret_60d": -35.31,
+        "ret_60d": -31.31,
         "margin_change": -1184.0,
         "margin_change_pct": -9.54
       },
@@ -436,14 +554,30 @@
         "ticker": "00981A.TW",
         "name": "統一台股增長主動式",
         "google": "https://www.google.com/search?q=%E7%B5%B1%E4%B8%80%E5%8F%B0%E8%82%A1%E5%A2%9E%E9%95%B7%E4%B8%BB%E5%8B%95%E5%BC%8F%20%E8%82%A1%E7%A5%A8",
-        "price": 18.65,
+        "price": 20.05,
         "change_pct": null,
         "currency": "TWD",
         "forward_pe": null,
         "pricing_power": 0,
         "competitiveness": 0,
         "news_reliability": 3,
-        "news": [],
+        "news": [
+          {
+            "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、0056 元大高股息、009816 凱基台灣TOP50、00981A 主動統一台股增長(1223)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+            "link": "https://news.google.com/rss/articles/CBMivAVBVV95cUxOT1NMMkJGTW1qTVVfanBrQnVKUlNLbG1wM0hYZzBYSnlIV0hic29Gakt0aVdxWi1SS0dyUWNiVVdrREwwcHpvd05lNlhUdzhhZkhfNHY4ZHNyWXp1VzJwTmhZNEJ2V05aQVRGSGxnLWl4R21aUG0zQzRiNmk4dWFERXVJQzZhc0Jmd2xURmw5d09oVFJsYVBMSmtxNWg4RFpXYnB0MzRKbkZObm9xdUp6VmVrWjE2c1RDQm1RQnU4SENSQzhNeXJOU3VLSGJDUm16aDFWZWt4V3F0c0sxY2N2Y3hfS1dLMFdVMnh5MFdNaDY2ZFpWM0pkVnRxamtmeWNlV29JOUh1TXVkWXNjbjF0NV9xT0tYMlJHeW1OdEtGWnktbDdPUXZvVjNNNEhhSEtFZkdnaHY4YXU4X294OFZJNFpQWF8zbHU5enNoSkVjWmhZazZzNHRRT2dteWgtdGktb2JvRUl2dFpuQjdqOTdScm5uVXRtb0VnTjUzeS1YOFUxb3FLcDk5ajg4THhVdGd5dXNfN2duR3VKV3h2bi1JSHJMU0lWWnZrbWN2cnQwcTQtaWo3RXg1d3dFeTZWekozU0hyZ2hvSXZFMkdrdnctSmZOMTdiV3NhVHdUbkZQeVkyZF83eU5vMnVOWFVBbDBYMTRyV0hpQ3dEdWtSRGthc3V2LUNjYjZzbndTaVlyY2ttMF9EOWFuVFlyTFYxaWVOTWRZeFlxV3JtYlN5dGJhVFZMRUV1eVkwUTV6MW5OQzVGVGx1QU84Y1RuQ1dSbHktU2FWcnFaVzYxV2hqZVpOT0Q2TjA3aXM5NWxrZF85V0NBbzh3QVpsdEF4SFBEbGdzWTY1bzJuQjR2Y1Nfcmh6eWhMM0lXOGZoSnhweGluTUIzS3pEUUxxSlp4bDczLXhicXAxU2hxNGhMb1dS?oc=5",
+            "published": "Wed, 23 Dec 2026 09:32:52 GMT"
+          },
+          {
+            "title": "12/23 00981A(主動統一台股增長) 持股異動｜新增 1 檔、刪除 1 檔-ETF股長 - CMoney投資網誌",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXYyY3VmbTZfZi1fanh5SlpuUmxUMFFOVnJ5VWE4UlhNMEdUZ2ZwVGZUWmE4NmY3bGJ0Y3drdTFDYUxFSVRQU1JITk5uSUtmSWMydlpmSUc3Qi1mZTJJZE1TWUdzTWdBYzVabXhvX0hVMHc5b2F2UTh3N0Q3dHJiVQ?oc=5",
+            "published": "Wed, 23 Dec 2026 11:42:44 GMT"
+          },
+          {
+            "title": "統一台股增長主動式ETF - 鉅亨網",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwd0FfM2dtcVlGX2lSZW90clBVMmt4Vi1mcDJ3NmkwaUwyS2RydTQxU2N6VllZWVVLb2sybGN0VDVWT2ctNS16SFVfMXVHSGNwOXhNaVBoMWt1OXhCdzEwQWlkOWlrdnBYMG5F?oc=5",
+            "published": "Thu, 17 Dec 2026 19:08:52 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.5,
           "near_main_support": 1.0,
@@ -457,12 +591,12 @@
         "score": 0.426,
         "rank": 2,
         "ma": {
-          "5": 20.164,
-          "10": 20.239,
-          "20": 21.29,
-          "60": 25.108,
-          "120": 27.023,
-          "240": 25.329
+          "5": 20.294,
+          "10": 20.516,
+          "20": 21.46,
+          "60": 25.308,
+          "120": 27.128,
+          "240": 25.32
         },
         "below_ma": [
           5,
@@ -473,10 +607,10 @@
           240
         ],
         "sharp_drop": false,
-        "drop_pct": -3.37,
-        "dist_to_support_pct": -12.76,
+        "drop_pct": 0.35,
+        "dist_to_support_pct": -6.22,
         "support": 21.379,
-        "ret_60d": -39.55,
+        "ret_60d": -34.58,
         "margin_change": -12174.0,
         "margin_change_pct": -4.73
       }
@@ -486,45 +620,60 @@
         "ticker": "NVDA",
         "name": "NVIDIA",
         "google": "https://www.google.com/search?q=NVIDIA%20%E8%82%A1%E7%A5%A8",
-        "price": 135.99,
+        "price": 139.675,
         "change_pct": null,
         "currency": "USD",
-        "forward_pe": 8.181716,
+        "forward_pe": 8.402802,
         "pricing_power": 5,
         "competitiveness": 5,
         "news_reliability": 5,
-        "news": [],
+        "news": [
+          {
+            "title": "Tigress Financial維持NVIDIA「強力買進」評等，目標價從425美元調降至360美元 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWEVWUmxxNGhmbVp3ZUwtRXNfdGI3QVBrQVBWNWR5REE3ZmR0RGNzeFQxYzlnbmJxSzBDZ1Z4T1luSk5PTUc5RUFMQVRpSWp6Y2FidkFLQnN1RjRnb2tYSHJzbmpHbFZMTk5XcA?oc=5",
+            "published": "Wed, 23 Dec 2026 18:33:46 GMT"
+          },
+          {
+            "title": "輝達設臨時營運主管團隊 黃仁勳談接班自嘲「最近感覺像被車撞了」 - udn",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFdURMVlZMOVhvN0RiOWVSaHMtWjA1Z1M0ZG9NLVQ0bE40WEE4bjlOQldJWk1RQUxtVzZodllvb3RIa3A0amZvNVdUWXdfclMyLVJN?oc=5",
+            "published": "Wed, 23 Dec 2026 18:41:35 GMT"
+          },
+          {
+            "title": "NVIDIA RTX Spark筆記型電腦新增多款模型、代理工具與遊戲 - DIGITIMES",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUVBdy1uY1NWQngtTHJpV2RUaVBZT0xNamZkeV9FVVBCc2FfNnkxZUExRXIzdXdXTEcwTW5tdVQ5V3VIY1JicVhCS2FqSkJyZXJOT2NramJCMlBiZWhXN0JLZ2ZGUFZEYzNjRlg3eUlGdDVjTEc2d0NaeUlYZW9Od1JFN2w1Q0RtTkNDemF3?oc=5",
+            "published": "Tue, 22 Dec 2026 19:16:16 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.333,
+          "below_ma": 0.25,
           "near_main_support": 1.0,
-          "not_overextended": 1.0,
+          "not_overextended": 0.973,
           "margin_reduction": 0.0,
-          "forward_pe_vs_peers": 0.722,
+          "forward_pe_vs_peers": 0.711,
           "pricing_power": 1.0,
           "competitiveness": 1.0,
           "news_reliability": 1.0
         },
-        "score": 0.6749,
+        "score": 0.6553,
         "rank": 1,
         "ma": {
-          "5": 135.94,
-          "10": 130.846,
-          "20": 138.734,
-          "60": 180.847,
-          "120": 197.701,
-          "240": 196.32
+          "5": 136.677,
+          "10": 131.215,
+          "20": 138.918,
+          "60": 180.909,
+          "120": 197.732,
+          "240": 196.336
         },
         "below_ma": [
-          20,
           60,
           120,
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 14.07,
-        "dist_to_support_pct": -15.06,
+        "drop_pct": 17.16,
+        "dist_to_support_pct": -12.76,
         "support": 160.099,
-        "ret_60d": -40.15,
+        "ret_60d": -38.53,
         "margin_change": null,
         "margin_change_pct": null
       },
@@ -532,33 +681,49 @@
         "ticker": "MU",
         "name": "Micron 美光",
         "google": "https://www.google.com/search?q=Micron%20%E7%BE%8E%E5%85%89%20%E8%82%A1%E7%A5%A8",
-        "price": 772.644,
+        "price": 770.98,
         "change_pct": null,
         "currency": "USD",
-        "forward_pe": 3.7554197,
+        "forward_pe": 3.7478166,
         "pricing_power": 3,
         "competitiveness": 4,
         "news_reliability": 5,
-        "news": [],
+        "news": [
+          {
+            "title": "Micron 美光宣布投資 250 億美元在紐約州設 HBM 先進封裝廠，2028 年先啟動試產 - XFastest News",
+            "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPTHlIN0xjb2lvcldGVEQ4RTZIZUZBTUFyT0xtemEtS0JseVNxZTRaQTNYY0pTVE41cFFfWDdVSTRZNUh1dklSWWZoR1R0aWlFVVAtQ2VjMTltZ3pUTEYxU0VYVzdmVUVBUkdQa25FaTBTMkpTRW9pRWd3QkJTMlRaSzliYUk1NE9ZTFhMdHhRZEt0eVp4cmtNRE04Tl9RekxMR0JtbEpxdHJVdTV6N3NWa25BZ1B0d1J1bXhhU3lIdmo1V2tiZ1RUV24zRW15YkRYRURtdHpCa011SGNHcjZSWHE3Z3VsUHNkSE5PYjl5M0dFN1BYXy1kT3RXWnJTSmFDV3d4R1M5WDl5Qm45TElCY0k5Q0M4VmY3ZU1aS3FoMUh0RmtYVEp6OTFMQVpWNDFSMFBfNVVTYWxwZ2xQRVBxNnRQNEJ5OXBaNW5VRnJVTXJacFhy?oc=5",
+            "published": "Fri, 18 Dec 2026 07:45:16 GMT"
+          },
+          {
+            "title": "蘋果結盟美光砸85億美元採購美製晶片 專供自研5G數據機 - Yahoo股市",
+            "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNVHU0ZHhWWmttamdyLTZ2a1FDbHE1RjF6ZU43Zmd5N2RTSHBlR0thTjZnU2Z6WlJBYk5fUzVXeFM5UmF3Z3dsazhFVy1tOXk4TjJENG53SHkwdzNuaU5GblU3UkRKQlpmWFBVX2huV1NRUC1TOTVnejhxLTFWTFVPdXQ2ZlhQVmtrRzQzcDh6YV9kd2ZXdS1sNXE2ekxLVGowTlNDRXJpbDFvZFdQekNsT3VXSWoyS1BZRkxEajZTZUNlMVBPczdhdmhSRE41bW5tRjR5eGQwb19HOGhSQ2lXcUVnellXSldONXh5SVhpYklPbFZ1aU11a3BQZ2xmNlBBR3R5UndjdzJFc21Ucmt0Z0xnOGVtZS12Y2F3elVTbFdHeVE0SnQxRElURnllMmFqWGRweXhSNDVsbEpPLWFZRC1yeFdBd1VDWGZISzJkdktXSzJHNndCRllOVzIyVkh2MXhGLXduaGhzaXNmMHVzUEdsdXZRdw?oc=5",
+            "published": "Thu, 17 Dec 2026 00:08:25 GMT"
+          },
+          {
+            "title": "美光示警出口管制和中國需求疲弱，記憶體晶片市場承壓 - TechNews 科技新報",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzJFYW53cHJqbDdlWlFqMXJmWWFjUnpuaUI4czd5VjQ0SlVmQTBuN2pKUDNudWdHTEs2a0VRN2JvbGx6Q3d0N2xjT1VZN0dfRThwYzBGTXdaLXl5Snd6dzVHS3ZuVU03ZHFfYkFocXVXVm8wYk5mTGFKb2h6Y0xQS0EtY2xvWnBOTzlhYlV3ekpwYjRUVXROd0Vjbw?oc=5",
+            "published": "Fri, 18 Dec 2026 04:32:41 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.333,
           "near_main_support": 0.0,
-          "not_overextended": 0.7,
+          "not_overextended": 0.712,
           "margin_reduction": 0.0,
           "forward_pe_vs_peers": 1.0,
           "pricing_power": 0.6,
           "competitiveness": 0.8,
           "news_reliability": 1.0
         },
-        "score": 0.5117,
+        "score": 0.5122,
         "rank": 2,
         "ma": {
-          "5": 808.141,
-          "10": 772.922,
-          "20": 729.01,
-          "60": 828.347,
-          "120": 886.3,
-          "240": 737.977
+          "5": 807.79,
+          "10": 772.746,
+          "20": 728.923,
+          "60": 828.318,
+          "120": 886.286,
+          "240": 737.969
         },
         "below_ma": [
           5,
@@ -567,10 +732,10 @@
           120
         ],
         "sharp_drop": false,
-        "drop_pct": 3.97,
-        "dist_to_support_pct": 21.37,
+        "drop_pct": 3.73,
+        "dist_to_support_pct": 21.09,
         "support": 636.698,
-        "ret_60d": -27.45,
+        "ret_60d": -27.61,
         "margin_change": null,
         "margin_change_pct": null
       },
@@ -578,33 +743,49 @@
         "ticker": "AMD",
         "name": "AMD",
         "google": "https://www.google.com/search?q=AMD%20%E8%82%A1%E7%A5%A8",
-        "price": 477.45,
+        "price": 480.74,
         "change_pct": null,
         "currency": "USD",
-        "forward_pe": 27.065346,
+        "forward_pe": 27.305231,
         "pricing_power": 4,
         "competitiveness": 4,
         "news_reliability": 5,
-        "news": [],
+        "news": [
+          {
+            "title": "OpenAI突破輝達「軟體護城河」 讓AMD晶片性價比超車2倍 - Yahoo股市",
+            "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPR0tmdXVHbjNXOWl3Nm5pNlVyY2REMjJRdV9ZUDdRYTBtYU1XSU1EQjJZdGVoc2dOVkIxMFl6ejVlVmhVcDhVd1NuXy1HZ3BIbEpieEczQ21LLWh3MmtsQUFfYkdhMElaNTVlZTZrX080TU51cHNCTU1pakRDRnI4YlR5bDFhNEJhWHhvekV6UGpOUHZZNUlEbTFHQWR0SDRRVnN1LTB2alF3akdvMzhPOGxIM3NIWnU1ZW5Od1ZPWHlEODdDQWp2eUtRSEhoNVU2RS1YWU5rRzhwZ19iWE9LOVpwOWFORWx2UTZBYm9PLVJYaC1wWVdyZ1ZnQ25Hd1Vwd0dqMjJndnItX1RLYzJ1bVA2aVFBd2Rsd1J5cFVEaWdody00UGdmb0hIeTJhVVhpdDBwZUJ3dUxIdS1JRl96d2VkYw?oc=5",
+            "published": "Tue, 22 Dec 2026 13:50:03 GMT"
+          },
+          {
+            "title": "輝達跌4％AMD重挫7％ 台指期一度狂瀉873點 台股週三拚力守38000點 - 自由財經",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MzBlakw5QWxfUjNRcE1uSXR4ZzNQbTdDTWw0YkN5T1ZtcGRudGpGVFRoOEloUTdzd3BYM09MMno0WHJ0ZUw5ZHFBcS1yOHBHRi0yTnlpU0NrdUE0MGVB0gFkQVVfeXFMTi02MTlmMlJtM3B1Q1p0eTc5WXNyQUY5RmFKS1RMVnBERm56dUpiUVRDMldBUGRON1hYN2RBa1lwSzJTTXZHNkQ1ZkNTNTJJbGdjSlBtdVZ2UHBWMU5tUTNocUVJTQ?oc=5",
+            "published": "Tue, 22 Dec 2026 17:05:59 GMT"
+          },
+          {
+            "title": "Linux 7.4支援AMD整合式GPU自動啟用PerfOpt，加快核心重啟時的記憶體搜尋 - iThome",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41TDU5M25LcGVoZHhLSkpTbnFWdnpUZDNVR1ptWEhacEVRTlNnNVJJeUFsVXV5S2NpQVVXZFBtaFY0QnZSVW91VFh0NG5GQQ?oc=5",
+            "published": "Tue, 22 Dec 2026 05:11:24 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.25,
-          "near_main_support": 0.959,
-          "not_overextended": 0.653,
+          "near_main_support": 0.912,
+          "not_overextended": 0.618,
           "margin_reduction": 0.0,
           "forward_pe_vs_peers": 0.0,
           "pricing_power": 0.8,
           "competitiveness": 0.8,
           "news_reliability": 1.0
         },
-        "score": 0.4685,
+        "score": 0.4621,
         "rank": 3,
         "ma": {
-          "5": 491.372,
-          "10": 454.673,
-          "20": 446.451,
-          "60": 511.678,
-          "120": 511.225,
-          "240": 415.734
+          "5": 492.034,
+          "10": 455.004,
+          "20": 446.617,
+          "60": 511.733,
+          "120": 511.252,
+          "240": 415.747
         },
         "below_ma": [
           5,
@@ -612,10 +793,10 @@
           120
         ],
         "sharp_drop": false,
-        "drop_pct": 14.83,
-        "dist_to_support_pct": 0.62,
+        "drop_pct": 15.63,
+        "dist_to_support_pct": 1.32,
         "support": 474.514,
-        "ret_60d": -21.42,
+        "ret_60d": -20.87,
         "margin_change": null,
         "margin_change_pct": null
       },
@@ -623,40 +804,56 @@
         "ticker": "AVGO",
         "name": "Broadcom",
         "google": "https://www.google.com/search?q=Broadcom%20%E8%82%A1%E7%A5%A8",
-        "price": 395.775,
+        "price": 397.452,
         "change_pct": null,
         "currency": "USD",
-        "forward_pe": 12.8462715,
+        "forward_pe": 12.900722,
         "pricing_power": 4,
         "competitiveness": 5,
         "news_reliability": 5,
-        "news": [],
+        "news": [
+          {
+            "title": "Key facts: Broadcom lifts AI semiconductor revenue forecast; focus buffers law; UVA arm sues - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMjRybFJGci1ZLXFVSXFoTFUwNlZKV0NIZ08xakUxdmJGdjlDS0lGSUdnNzFlaDlqTnV5Qzdhbkc5ZHJlN0NTVHM5RFY2OGNrbmVFU3hmYkVOcFhwa19nMVg5LUhFYWNkUmVmQnZLSzUxUzl1LU5TSEVvdlU5QWdYOFhaZ3lvWWZJV3ZxaWd3WTNsZnlrUFpJU3A2SzM2Q3NuVXF4QkNLWDRSYWxRYWcwaHZqSXE4Qzh1NEpzVnBubHpEZVBUbUtXMWZIMnNGRjJmV2dKT05HTEhHeDJ6OF9xRUtlUks?oc=5",
+            "published": "Wed, 23 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "Broadcom修補VMware平臺13個漏洞，涉及可能讓攻擊者突破虛擬機器隔離的重大漏洞 - iThome",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ORkdHaU5uaHZoUTZOZkJ1NUpxUmhoenBEeVZDZHFNSHBYcmRsUURGSWdjSXY2d0N3d2N6X1F5dXdBcXAyYTliZ2hFeHluQQ?oc=5",
+            "published": "Tue, 22 Dec 2026 04:04:31 GMT"
+          },
+          {
+            "title": "Broadcom Inc. (AVGO) 股票預測 - Yahoo 財經",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHc1ME9pNEtXckNoZWNNN3h5VFpJUXlqUm1zME91MzlCVXZnRlpHeG1JcXNqMjcxUDBTX0RsVzQzNGY4NkpHMlBnUjRFdXhGc2U3LVFVMlN0aHdCLVg3Q1U4SUtlalplVndXWnNlNmczaVZMTWFNYmxwNUh2TTBfSlh6TEpDYk1BYjU0LU0wSTk?oc=5",
+            "published": "Wed, 23 Dec 2026 03:28:05 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.0,
-          "near_main_support": 0.712,
-          "not_overextended": 0.205,
+          "near_main_support": 0.682,
+          "not_overextended": 0.181,
           "margin_reduction": 0.0,
-          "forward_pe_vs_peers": 0.278,
+          "forward_pe_vs_peers": 0.289,
           "pricing_power": 0.8,
           "competitiveness": 1.0,
           "news_reliability": 1.0
         },
-        "score": 0.4432,
+        "score": 0.4406,
         "rank": 4,
         "ma": {
-          "5": 387.258,
-          "10": 362.419,
-          "20": 341.425,
-          "60": 340.238,
-          "120": 358.929,
-          "240": 362.591
+          "5": 387.6,
+          "10": 362.59,
+          "20": 341.511,
+          "60": 340.267,
+          "120": 358.943,
+          "240": 362.598
         },
         "below_ma": [],
         "sharp_drop": false,
-        "drop_pct": 13.08,
-        "dist_to_support_pct": 4.32,
+        "drop_pct": 13.57,
+        "dist_to_support_pct": 4.77,
         "support": 379.318,
-        "ret_60d": 11.44,
+        "ret_60d": 11.92,
         "margin_change": null,
         "margin_change_pct": null
       }
@@ -666,33 +863,49 @@
         "ticker": "ARKK",
         "name": "ARK Innovation ETF",
         "google": "https://www.google.com/search?q=ARK%20Innovation%20ETF%20%E8%82%A1%E7%A5%A8",
-        "price": 76.23,
+        "price": 76.5,
         "change_pct": null,
         "currency": "USD",
         "forward_pe": null,
         "pricing_power": 0,
         "competitiveness": 0,
         "news_reliability": 3,
-        "news": [],
+        "news": [
+          {
+            "title": "ARK Innovation UCITS ETF (ARCKL.XC) 持股 - Yahoo 財經",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QVjNpc3YzRXQwMzVzQ0VrLXVnd0hQU1lCXzhhSm9lemtCNEpjMHBKSm9FXzJLdE95VUh3YlQtb2pPODUzSGI5dHljQWx1WFdmVUxBNUVYZUJaWGllTUNzUEVTZw?oc=5",
+            "published": "Sat, 19 Dec 2026 21:38:33 GMT"
+          },
+          {
+            "title": "09KBETF數據：股利、報酬率(TRADEGATE:09KB) - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCblQ1VTMwSmNEaGljdEFkTTRvRE5vWFBPMTF4Wll2dXdIN1MzLUhIcmdoRENnSGpickxiWVM0TUVaT2F1NElwaU1VUW95Y21PcXZxLTZTUWxRN29SamdzZHpsVlUwWUotbVE?oc=5",
+            "published": "Sun, 20 Dec 2026 05:35:11 GMT"
+          },
+          {
+            "title": "ARK Innovation UCITS ETF (ARCKL.XC) 表現記錄 - Yahoo 財經",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYWlpJUlpjOVdOa3hJTHhYUmFOU0U3dFlRWGlMSThRemp0OTZTMWhKRTUxRThPUkh0UG83LVhWd1N1QXh0dXZmQTVhMHdJVEd0SXJxQzFtUk9QVFU4QTYzMzIwNGMwNTg?oc=5",
+            "published": "Sat, 19 Dec 2026 10:05:42 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.25,
-          "near_main_support": 0.505,
-          "not_overextended": 0.697,
+          "near_main_support": 0.479,
+          "not_overextended": 0.678,
           "margin_reduction": 0.0,
           "forward_pe_vs_peers": 0.5,
           "pricing_power": 0.0,
           "competitiveness": 0.0,
           "news_reliability": 0.6
         },
-        "score": 0.2403,
+        "score": 0.2369,
         "rank": 1,
         "ma": {
-          "5": 75.288,
-          "10": 72.518,
-          "20": 71.868,
-          "60": 78.247,
-          "120": 79.895,
-          "240": 77.56
+          "5": 75.342,
+          "10": 72.545,
+          "20": 71.881,
+          "60": 78.252,
+          "120": 79.897,
+          "240": 77.561
         },
         "below_ma": [
           60,
@@ -700,10 +913,10 @@
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 9.78,
-        "dist_to_support_pct": 7.43,
+        "drop_pct": 10.17,
+        "dist_to_support_pct": 7.81,
         "support": 70.956,
-        "ret_60d": -14.78,
+        "ret_60d": -14.48,
         "margin_change": null,
         "margin_change_pct": null
       },
@@ -711,43 +924,59 @@
         "ticker": "AIQ",
         "name": "Global X AI ETF",
         "google": "https://www.google.com/search?q=Global%20X%20AI%20ETF%20%E8%82%A1%E7%A5%A8",
-        "price": 58.97,
+        "price": 59.22,
         "change_pct": null,
         "currency": "USD",
         "forward_pe": null,
         "pricing_power": 0,
         "competitiveness": 0,
         "news_reliability": 3,
-        "news": [],
+        "news": [
+          {
+            "title": "Global X 人工智能與創新科技主動型ETF - 基本 - ETF - MoneyDJ",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XbzRVRWtFZDl4TUdfU1I4SzF0aFg3RFBxbUx1LUJLOElzdWVQTndGcExJUmUwTERkWWRnX25rTzhaMDFIX2tIbHFtS29LRjdrX2tqdXBLWXdPbV9qeUx6SFlHUlJ0V1BkVmt4aFdpNDJoQWlm?oc=5",
+            "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "【即時新聞】AI晶片出口管制恐拖累經濟成長，Global X機器人與人工智慧ETF(BOTZ)受矚目-川爺講美股 - CMoney投資網誌",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd3RWZzlhWmozakFIUWJ1YWZ5OXljcnpQa28tb2diMV9wTTZMbmNqU3ViNmRteV93NElTczF2OEJ0VGFZdVN0dWM4ZURSaDhIbjg4MEttcWNNRUdkR0MxZUFDOTdLbExGNUtUd3NJWUFzc2FfcEJTUXVuUkhrc3JEY1BqMA?oc=5",
+            "published": "Wed, 23 Dec 2026 11:06:57 GMT"
+          },
+          {
+            "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnVBY096dDZCOGFwWmlsVXJIYUlDRG9STGNNcl9qd2JzQ1ZobkVkVF95ejJadURIS3JZX3dqZGNqQUFKQW1EYWVxYklzMXVSQi14TUd4YkJleEhXcmIxZ0ZUMWFscEhMeFN3TVQwR3ZFbTZJZU1LMXpURGcxVWNNOFpGOGxJZGVyUmpkQW9VS2lwVmhwdjVya2lkd0duOUlYQ1RNWUFSTXZ3Uk52bVREOVJlc1FaOVc5RlhhcnBJbndGZw?oc=5",
+            "published": "Wed, 23 Dec 2026 12:00:00 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.167,
-          "near_main_support": 0.449,
-          "not_overextended": 0.768,
+          "near_main_support": 0.418,
+          "not_overextended": 0.747,
           "margin_reduction": 0.0,
           "forward_pe_vs_peers": 0.5,
           "pricing_power": 0.0,
           "competitiveness": 0.0,
           "news_reliability": 0.6
         },
-        "score": 0.2216,
+        "score": 0.2175,
         "rank": 2,
         "ma": {
-          "5": 58.322,
-          "10": 56.787,
-          "20": 56.354,
-          "60": 59.801,
-          "120": 61.208,
-          "240": 58.216
+          "5": 58.372,
+          "10": 56.812,
+          "20": 56.366,
+          "60": 59.805,
+          "120": 61.21,
+          "240": 58.217
         },
         "below_ma": [
           60,
           120
         ],
         "sharp_drop": false,
-        "drop_pct": 7.83,
-        "dist_to_support_pct": 8.27,
+        "drop_pct": 8.28,
+        "dist_to_support_pct": 8.73,
         "support": 54.466,
-        "ret_60d": -9.35,
+        "ret_60d": -8.96,
         "margin_change": null,
         "margin_change_pct": null
       }
@@ -764,9 +993,25 @@
         "pricing_power": 4,
         "competitiveness": 5,
         "news_reliability": 4,
-        "news": [],
+        "news": [
+          {
+            "title": "台灣三星電子宣布 朴惠隣常務接任台灣三星電子總經理 - samsung.com",
+            "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOQ2lZaEtwZHFUZXlhM3IySC0tM25PaXE5N21FT3Jxak5Zd2RYckQxQ25FQ3FvRU1XclY0R3FfTnl3WDRoeEtDdHNJUW8tUGJMQ081Q3M3R1czclhKQTRJbDEzRTl2MFl1LS1UQzFCcTJOV3pDQWVhTzlhS0RJYnY2dHh3WTV0RnJORG52YjNJV0pEcWlHMXVXNWhPX3RxTnNyNVlZQUFlV1JtTlFoM1cyT3ZqV1RIRVlVdG5ESVpUNTRZRzN2NVpTWkYxOXlZZHB3T3pLNkFYdlpuYWcwM2Zrd1oxdDhfTTcydktwYlNSUHdKYUNvQlY0TWpGOU9RSklYOHJmU2UxMWFmM0NselFDWEJvWlp6RzRPOWpidVBpdVhpakdFcDg4RGQyRmVBVjh0YnNsSmx0OWJPd21YOVRsY1lGclRWZGYta09B?oc=5",
+            "published": "Wed, 23 Dec 2026 04:37:33 GMT"
+          },
+          {
+            "title": "【Samsung】三星電子據報定2027年營業利潤目標約580萬億韓圜 將創新高 - 香港經濟日報HKET",
+            "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPRXRhZVZVOVB0M1BBZkltYmFkb2ZvWmdtR1d1djRYRzNOb0YxcHFWTWdFN3ZVZU9LMXFZeVNUX0lrNEVpbGJLNkI0RTBaa0ZYMDl6bzBaSUxLdHczWE9hbVdCYk1uV015RlpFRHZnZXp6U2cxOVdLZUxyWTZEUnJueFVhZV9hNzlQeHBEeEt2bTY3T2hFUVA1RmJnTkFfR05vMTZTV1JhVVZKZXpqM3BiSGx3TEExLU1VX2hGTjdsRG9QTXVkVjFFTWpBMjVZeVAxTEc5aW1lSDdRSWh4OTllcm9GUlFxVzduclBhVUJjN1pJT0VILVNJS3hUcGFaZGtBaEVHRUFsVG5uOEI3cG1aWEk2dGhoTXdhYnlPWVNQWnpaN3ItZzFTZ1NLWDh2UkJ2S1BvMFRmVWhuUlhUUTQ2Z0Z0TER0Tm1BWHU3QzNiTWVQOU9GTGRaSXBHUlhpR05EdmFYckFqY0hCTEZyS1A1VXgtT3ZFdU91ZjMxcTZYS255ekpwcVpjSklCV1lGMmZGQWl3WTM4U05rRG8?oc=5",
+            "published": "Wed, 23 Dec 2026 12:05:10 GMT"
+          },
+          {
+            "title": "台灣三星電子宣布朴惠隣接任總經理梁準原升任總部負責西南亞區業務- SayDigi - SayDigi | 點子生活",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82NXpQMUt4VGFuVWJvdHdDSThRSWdyQkFSWkI0Z1V3NVY3aldCbzVqUDYtRk95dVpiZDdTZDB2THVxTGtMbDVia3ZiRk9DT2hKUzVoR04wQQ?oc=5",
+            "published": "Wed, 23 Dec 2026 09:04:36 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.333,
+          "below_ma": 0.417,
           "near_main_support": 1.0,
           "not_overextended": 1.0,
           "margin_reduction": 0.0,
@@ -775,27 +1020,28 @@
           "competitiveness": 1.0,
           "news_reliability": 0.8
         },
-        "score": 0.5954,
+        "score": 0.612,
         "rank": 1,
         "ma": {
-          "5": 180480.0,
-          "10": 178640.0,
-          "20": 183095.0,
-          "60": 207988.333,
-          "120": 234477.5,
-          "240": 228993.542
+          "5": 179120.0,
+          "10": 178800.0,
+          "20": 182590.0,
+          "60": 209475.0,
+          "120": 235754.167,
+          "240": 228739.792
         },
         "below_ma": [
+          5,
           20,
           60,
           120,
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 3.91,
-        "dist_to_support_pct": -1.22,
+        "drop_pct": 4.19,
+        "dist_to_support_pct": -2.26,
         "support": 183039.0,
-        "ret_60d": -33.65,
+        "ret_60d": -33.74,
         "margin_change": null,
         "margin_change_pct": null
       },
@@ -810,10 +1056,26 @@
         "pricing_power": 4,
         "competitiveness": 5,
         "news_reliability": 4,
-        "news": [],
+        "news": [
+          {
+            "title": "SK海力士傳赴矽谷建置AI晶片測試平台 強化客製化HBM布局 - DIGITIMES",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSTlaY1I4bVR2SE9kaDN1RkQ2THJVUFJTVlNqNmpQc25STFFrNEdtMFphRngwR243TnVMWTdJNkpEY1ZpSlBHcWFFeFdTOVpoS0NzX3FjbFpKeEZfVDZuR1JBeUlNOFVwN1lWYWhMOE5yd29ud2lDQkJ5ZWUyTFVxalZ4OHBIZFd2RG56Z0RR?oc=5",
+            "published": "Wed, 23 Dec 2026 03:31:00 GMT"
+          },
+          {
+            "title": "美國晶片管制再升級！三星、SK海力士反成意外贏家？韓媒揭原因 | 國際要聞 | 全球 - NOWnews今日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80amlzLWFDZF95TkNqMUFSTmZzd3ZmdkNwUnE3YXNTN1RWTzc0dVRMMHQ0X3BqMktWdWFKUk5tNmxZckxfN29Xb1FKYWs?oc=5",
+            "published": "Tue, 22 Dec 2026 07:36:00 GMT"
+          },
+          {
+            "title": "三星 HBM 將反超SK海力士：機構估 2027 年佔 40% 市場份額，或成記憶體最大供應 - XFastest News",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYWxRR2g4UGplSmZQaU84R3lOWndtdjYwcHZwb01ydWExdVBpY1cxUEw4cnplQURueURvUjNkUWdzdHNVd0pDMFVtUWRaMU8xa0k4YjVScFdCeUU2bzU4dGp1SlMwdi03UzlaVVh5Z2RCY19NNzh3X1dyZVZQV2s5T0pUUENsSDF1MjlOWmJnNS1rYnBGTEtmQjVORDN3NERvZ3pndk5IZUg0bk9KR3lyaUhRLXBpWXl4dmhxYjNweTY4OXpuTzN0LWEzclR5eGhiQThCR2VKeUs3S3ptaHlnN2FRR3J2UXZNOE10aXV2S1Z5UEpKOHc?oc=5",
+            "published": "Tue, 22 Dec 2026 21:22:58 GMT"
+          }
+        ],
         "factors": {
           "below_ma": 0.5,
-          "near_main_support": 0.521,
+          "near_main_support": 0.49,
           "not_overextended": 1.0,
           "margin_reduction": 0.0,
           "forward_pe_vs_peers": 0.542,
@@ -821,15 +1083,15 @@
           "competitiveness": 1.0,
           "news_reliability": 0.8
         },
-        "score": 0.5934,
+        "score": 0.5903,
         "rank": 2,
         "ma": {
-          "5": 1211000.0,
-          "10": 1201000.0,
-          "20": 1214200.0,
-          "60": 1311766.667,
-          "120": 1543216.667,
-          "240": 1441400.0
+          "5": 1210800.0,
+          "10": 1206200.0,
+          "20": 1206850.0,
+          "60": 1321616.667,
+          "120": 1555491.667,
+          "240": 1439208.333
         },
         "below_ma": [
           5,
@@ -840,10 +1102,10 @@
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 0.09,
-        "dist_to_support_pct": 7.19,
+        "drop_pct": 2.34,
+        "dist_to_support_pct": 7.65,
         "support": 1098040.0,
-        "ret_60d": -33.31,
+        "ret_60d": -33.14,
         "margin_change": null,
         "margin_change_pct": null
       }
@@ -853,46 +1115,60 @@
         "ticker": "2644.T",
         "name": "Global X Japan Semiconductor ETF",
         "google": "https://www.google.com/search?q=Global%20X%20Japan%20Semiconductor%20ETF%20%E8%82%A1%E7%A5%A8",
-        "price": 2960.0,
+        "price": 3024.0,
         "change_pct": null,
         "currency": "JPY",
         "forward_pe": null,
         "pricing_power": 0,
         "competitiveness": 0,
         "news_reliability": 3,
-        "news": [],
+        "news": [
+          {
+            "title": "Global X Japan Semiconductor ETF Shs Thailand Depositary Receipts Repr 1 Sh現金流– SET:JPSEMI24 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YUFMzOE5qYWJBSVpSeEJqUmJqdHRtbFdZelFTRDdBTjBrQWN0cTVicmNHT1lFRGd4YWRnaG1IZjFkNkRTbUxkOWYzRjVOLXVDa1F1OEUwX0tSMzF1NWxnaXUtQ2pyZlRIVFM1bEcyUWVDY1l5WXZYeA?oc=5",
+            "published": "Thu, 17 Dec 2026 22:49:47 GMT"
+          },
+          {
+            "title": "Global X Japan Semiconductor ETF Shs Thailand Depositary Receipts Repr 1 Sh 統計數據– SET:JPSEMI24 - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEtaZWxJeHdHVWdkRlNEeXNUTmVvc183SmxkekFjR2lUbjdzcnVYOHB3TzUwQXZOR0wxMERoS0I4dnlZUGhhRW5RZDZ4a1ZldnZFZk0ydEN4cHAyVVFzQkJUaG5USm1nVFAzUERBRHViSV9oQ0h1VDdpS2RtRWdoQ0kwdnhrcDRn?oc=5",
+            "published": "Thu, 17 Dec 2026 15:40:59 GMT"
+          },
+          {
+            "title": "Global X日本半導體ETF-ETF基本資料 - MoneyDJ",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtb0hmUUJ5MnE5NjNSMDQtZEh5VGdJX1ZwSm5zZHZxdjVLVDQ2d0dZcUJma1RMOXdVWDI2REtuVlcwZzVxRmZsNlRmNDAwVXFKR2ZzVFRoN2JfYlQ3RkcxR1A1Ym5vc3hWSS1mQzdUR0JVN3h1SUlZTmdNQQ?oc=5",
+            "published": "Mon, 27 Apr 2026 04:11:40 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.417,
-          "near_main_support": 0.409,
-          "not_overextended": 0.99,
+          "below_ma": 0.25,
+          "near_main_support": 0.252,
+          "not_overextended": 0.875,
           "margin_reduction": 0.0,
           "forward_pe_vs_peers": 0.5,
           "pricing_power": 0.0,
           "competitiveness": 0.0,
           "news_reliability": 0.6
         },
-        "score": 0.2787,
+        "score": 0.224,
         "rank": 1,
         "ma": {
-          "5": 3017.4,
-          "10": 2964.2,
-          "20": 2953.85,
-          "60": 3392.017,
-          "120": 3788.583,
-          "240": 3649.5
+          "5": 3001.8,
+          "10": 2978.1,
+          "20": 2950.1,
+          "60": 3408.733,
+          "120": 3805.792,
+          "240": 3647.779
         },
         "below_ma": [
-          5,
-          10,
           60,
           120,
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 2.71,
-        "dist_to_support_pct": 8.87,
+        "drop_pct": 3.46,
+        "dist_to_support_pct": 11.22,
         "support": 2718.91,
-        "ret_60d": -26.86,
+        "ret_60d": -23.69,
         "margin_change": null,
         "margin_change_pct": null
       }
@@ -902,17 +1178,33 @@
         "ticker": "0052.TW",
         "name": "富邦科技 (台灣)",
         "google": "https://www.google.com/search?q=%E5%AF%8C%E9%82%A6%E7%A7%91%E6%8A%80%20%28%E5%8F%B0%E7%81%A3%29%20%E8%82%A1%E7%A5%A8",
-        "price": 50.9,
+        "price": 53.0,
         "change_pct": null,
         "currency": "TWD",
         "forward_pe": null,
         "pricing_power": 0,
         "competitiveness": 0,
         "news_reliability": 3,
-        "news": [],
+        "news": [
+          {
+            "title": "0052一年配息幾次？小台積ETF還可以買嗎？配息、成分股一次看－ETF指南 - 商業周刊",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2WnVsTjBIc0tOaVFLbFFWalFIU2s4eFdYTm9sd2pWZVZjZUJkVVdpYkRNejM2V0hOWmZZTi11Vm82NXBwWVcxR1VKZU9DLXhHR0wtQVplYzNDWkhTUTJfN2tQY3lyZw?oc=5",
+            "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "12/8 ETF 三大法人買賣超日榜｜合計買超最多0052(富邦科技)、賣超最多00406A(主動中信台灣收益)-ETF股長 - CMoney投資網誌",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkl5MkFMNjk3WFdDY2E1MWZvVnQ0STNjUGNVWEYyOWVTc2VkZjB4RldSLTEwaXkyU1lZel9Rak9oUmNfSHJyak5BckdOcnVCbm1uTFJ0bWNpbVc3SGVjdFlrVkVtaFd3d0NxT3F0UFk2eEZaVUdPaExuRk5uWlRsWA?oc=5",
+            "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+          },
+          {
+            "title": "掌握台灣科技成長動能0052 富邦科技ETF聚焦產業龍頭| 理財 - 非凡新聞台",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wWDluRWdHb2JOa0x3OEdhQzVVazFyV2ktcnlvMGNrZXctRHRuakVSQi1nQjBxQm9EMVEwb3hkb0szLXkwS2hKQTZ4X0xsYV9MNC0xM3ZPVERmT1BiTVdB?oc=5",
+            "published": "Thu, 12 Nov 2026 08:00:00 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.5,
-          "near_main_support": 0.547,
+          "below_ma": 0.333,
+          "near_main_support": 0.253,
           "not_overextended": 1.0,
           "margin_reduction": 1.0,
           "forward_pe_vs_peers": 0.5,
@@ -920,29 +1212,27 @@
           "competitiveness": 0.0,
           "news_reliability": 0.6
         },
-        "score": 0.4597,
+        "score": 0.397,
         "rank": 1,
         "ma": {
-          "5": 51.79,
-          "10": 51.351,
-          "20": 53.086,
-          "60": 58.14,
-          "120": 59.777,
-          "240": 54.854
+          "5": 51.448,
+          "10": 51.561,
+          "20": 53.298,
+          "60": 58.383,
+          "120": 59.881,
+          "240": 54.794
         },
         "below_ma": [
-          5,
-          10,
           20,
           60,
           120,
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 3.48,
-        "dist_to_support_pct": 6.8,
+        "drop_pct": 5.26,
+        "dist_to_support_pct": 11.2,
         "support": 47.66,
-        "ret_60d": -22.17,
+        "ret_60d": -19.02,
         "margin_change": -2232.0,
         "margin_change_pct": -19.94
       },
@@ -950,16 +1240,32 @@
         "ticker": "EWY",
         "name": "iShares 韓國 ETF",
         "google": "https://www.google.com/search?q=iShares%20%E9%9F%93%E5%9C%8B%20ETF%20%E8%82%A1%E7%A5%A8",
-        "price": 125.8,
+        "price": 126.91,
         "change_pct": null,
         "currency": "USD",
         "forward_pe": null,
         "pricing_power": 0,
         "competitiveness": 0,
         "news_reliability": 3,
-        "news": [],
+        "news": [
+          {
+            "title": "Ishares Msci South Korea ETF Shs Cert Deposito Arg Repr 0.02 Shs的員工人數– BCBA:EWY - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjJneElyZTFLRlFWc0Z6aWZzYVlMa29vZzVVUV9IVU54cnZWVExQSUpTMThFazU4djdTOV9TMmFzSVJ4dl9CRHNMVmN3TW5fdVF1MjExOWJVZV9tblozci1VbDVGNWlNdFdBT1lZWXF0QkZuOGcwRDhPSkFuRDhvaU1PaHE5NWMzc2VEZExnVzIzNW9aaHRoeXl4SzFiUQ?oc=5",
+            "published": "Thu, 17 Dec 2026 08:42:28 GMT"
+          },
+          {
+            "title": "MSCI韓國指數ETF-iShares(EWY)股價、新聞、報價和圖表 - Moomoo",
+            "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRUx1aExxV1hhV3NKZnN6U1dxRkJybWw2cU9wY1daenMzbWt5SjdTelVaQ3Y4UW5RaXB1VGs0OVJjN2NTbTN0T1VmSjREY0VYVEVCMlR4QmJ1Zk1rV2lXTmZMYWpWaVpKYlNhT25RSjM0TVdJVEE0bkpaOTdvWGdlVVVJdXk3T0VFMXlIT01iX1hSTFQ0U0FvdHlFYzM1eGltbGVkaXdDcGVhX1Y4THpMcVR4SkN2MHpocVpCWWtNd0tzUXppRjY0WEM1Mm9BTUxNUHRhVklXUW55ZGRBd0dkeXp4cnN2ZkYxeWk2MU5tTENGVHI2TUM1N1pBc1h0TUU2LWxvc2NOTXNCR3ZSLTFVU0J3XzlDZzI3a1V1Z0ZYWk5IbkpKY2ZRdkE4WlM?oc=5",
+            "published": "Thu, 17 Dec 2026 11:37:30 GMT"
+          },
+          {
+            "title": "韓國央行年底再升息25基點至3.25% 上修GDP並示警通膨恐促明年續升息 - CMoney",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ZmVBdGVSVl84Z0pQeHBlSC1uWEhLZXAwYTVNazhUTW9UUmZ1T2FBLXlrTnVKcmx6VFhQQXcwOFktNEdUZXpVdXNLVmVKRzR0TDRtWVI5N2Q?oc=5",
+            "published": "Wed, 25 Nov 2026 08:00:00 GMT"
+          }
+        ],
         "factors": {
-          "below_ma": 0.5,
+          "below_ma": 0.417,
           "near_main_support": 1.0,
           "not_overextended": 1.0,
           "margin_reduction": 0.0,
@@ -968,18 +1274,17 @@
           "competitiveness": 0.0,
           "news_reliability": 0.6
         },
-        "score": 0.355,
+        "score": 0.3383,
         "rank": 2,
         "ma": {
-          "5": 126.18,
-          "10": 132.587,
-          "20": 137.883,
-          "60": 150.487,
-          "120": 162.988,
-          "240": 158.22
+          "5": 126.402,
+          "10": 132.698,
+          "20": 137.938,
+          "60": 150.506,
+          "120": 162.998,
+          "240": 158.224
         },
         "below_ma": [
-          5,
           10,
           20,
           60,
@@ -987,10 +1292,10 @@
           240
         ],
         "sharp_drop": false,
-        "drop_pct": 5.43,
-        "dist_to_support_pct": -1.49,
+        "drop_pct": 6.36,
+        "dist_to_support_pct": -0.62,
         "support": 127.7,
-        "ret_60d": -32.76,
+        "ret_60d": -32.17,
         "margin_change": null,
         "margin_change_pct": null
       }
@@ -1011,30 +1316,30 @@
       "news": [],
       "factors": {
         "below_ma": 0.0,
-        "near_main_support": 0.745,
-        "not_overextended": 0.041,
+        "near_main_support": 0.794,
+        "not_overextended": 0.018,
         "margin_reduction": 0.0,
         "forward_pe_vs_peers": 0.282,
         "pricing_power": 0.6,
         "competitiveness": 0.8,
         "news_reliability": 0.8
       },
-      "score": 0.3688,
+      "score": 0.3725,
       "rank": 4,
       "ma": {
-        "5": 772.4,
-        "10": 715.4,
-        "20": 718.3,
-        "60": 739.683,
-        "120": 738.092,
-        "240": 644.56
+        "5": 735.0,
+        "10": 700.9,
+        "20": 710.45,
+        "60": 737.9,
+        "120": 737.867,
+        "240": 643.017
       },
       "below_ma": [],
       "sharp_drop": false,
-      "drop_pct": 27.95,
-      "dist_to_support_pct": 3.82,
+      "drop_pct": 35.14,
+      "dist_to_support_pct": 3.09,
       "support": 824.5,
-      "ret_60d": 12.63,
+      "ret_60d": 13.48,
       "margin_change": 845.0,
       "margin_change_pct": 42.72,
       "group": "台股_半導體"
@@ -1043,40 +1348,56 @@
       "ticker": "AVGO",
       "name": "Broadcom",
       "google": "https://www.google.com/search?q=Broadcom%20%E8%82%A1%E7%A5%A8",
-      "price": 395.775,
+      "price": 397.452,
       "change_pct": null,
       "currency": "USD",
-      "forward_pe": 12.8462715,
+      "forward_pe": 12.900722,
       "pricing_power": 4,
       "competitiveness": 5,
       "news_reliability": 5,
-      "news": [],
+      "news": [
+        {
+          "title": "Key facts: Broadcom lifts AI semiconductor revenue forecast; focus buffers law; UVA arm sues - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMjRybFJGci1ZLXFVSXFoTFUwNlZKV0NIZ08xakUxdmJGdjlDS0lGSUdnNzFlaDlqTnV5Qzdhbkc5ZHJlN0NTVHM5RFY2OGNrbmVFU3hmYkVOcFhwa19nMVg5LUhFYWNkUmVmQnZLSzUxUzl1LU5TSEVvdlU5QWdYOFhaZ3lvWWZJV3ZxaWd3WTNsZnlrUFpJU3A2SzM2Q3NuVXF4QkNLWDRSYWxRYWcwaHZqSXE4Qzh1NEpzVnBubHpEZVBUbUtXMWZIMnNGRjJmV2dKT05HTEhHeDJ6OF9xRUtlUks?oc=5",
+          "published": "Wed, 23 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Broadcom修補VMware平臺13個漏洞，涉及可能讓攻擊者突破虛擬機器隔離的重大漏洞 - iThome",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ORkdHaU5uaHZoUTZOZkJ1NUpxUmhoenBEeVZDZHFNSHBYcmRsUURGSWdjSXY2d0N3d2N6X1F5dXdBcXAyYTliZ2hFeHluQQ?oc=5",
+          "published": "Tue, 22 Dec 2026 04:04:31 GMT"
+        },
+        {
+          "title": "Broadcom Inc. (AVGO) 股票預測 - Yahoo 財經",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHc1ME9pNEtXckNoZWNNN3h5VFpJUXlqUm1zME91MzlCVXZnRlpHeG1JcXNqMjcxUDBTX0RsVzQzNGY4NkpHMlBnUjRFdXhGc2U3LVFVMlN0aHdCLVg3Q1U4SUtlalplVndXWnNlNmczaVZMTWFNYmxwNUh2TTBfSlh6TEpDYk1BYjU0LU0wSTk?oc=5",
+          "published": "Wed, 23 Dec 2026 03:28:05 GMT"
+        }
+      ],
       "factors": {
         "below_ma": 0.0,
-        "near_main_support": 0.712,
-        "not_overextended": 0.205,
+        "near_main_support": 0.682,
+        "not_overextended": 0.181,
         "margin_reduction": 0.0,
-        "forward_pe_vs_peers": 0.278,
+        "forward_pe_vs_peers": 0.289,
         "pricing_power": 0.8,
         "competitiveness": 1.0,
         "news_reliability": 1.0
       },
-      "score": 0.4432,
+      "score": 0.4406,
       "rank": 4,
       "ma": {
-        "5": 387.258,
-        "10": 362.419,
-        "20": 341.425,
-        "60": 340.238,
-        "120": 358.929,
-        "240": 362.591
+        "5": 387.6,
+        "10": 362.59,
+        "20": 341.511,
+        "60": 340.267,
+        "120": 358.943,
+        "240": 362.598
       },
       "below_ma": [],
       "sharp_drop": false,
-      "drop_pct": 13.08,
-      "dist_to_support_pct": 4.32,
+      "drop_pct": 13.57,
+      "dist_to_support_pct": 4.77,
       "support": 379.318,
-      "ret_60d": 11.44,
+      "ret_60d": 11.92,
       "margin_change": null,
       "margin_change_pct": null,
       "group": "美股_記憶體與半導體"
@@ -1092,33 +1413,49 @@
       "pricing_power": 2,
       "competitiveness": 3,
       "news_reliability": 3,
-      "news": [],
+      "news": [
+        {
+          "title": "創見連續20年入選台灣25大國際品牌品牌價值成長38%居冠| 全球中央 - 中央社 CNA",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84cXhyZ25KdXBBeXJjYkNucDdFT0YwVVJUektMNmVwS2tKeWw1dnVqcjk2WkFHbmt2ZE8tWW4zZTJ2RnJlSHFmdWlpZlVWQlZOZC04d3hjU2NuRnN4RzhQR19HanRvUQ?oc=5",
+          "published": "Tue, 22 Dec 2026 11:48:00 GMT"
+        },
+        {
+          "title": "焦點股》創見：高股息ETF納成分股 逆勢勁揚 - 自由財經",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xaENpdWE1ODhyNnN6R2EzREpoTDd3ZlFMTWFkeE5RWGdpVE9IeDljc01lSHQxSDZ2SnAtVjRFUVZUTjVWeVAzS1kzRjZvN3VPR3lQbmxDMmUyRmVyRlU00gFkQVVfeXFMTkNTaVhCdk5wZDFFczFuTDNMTlZtY3FVVVI3V21aejdDSThmNFlDV0NUUEpqQXk5LUdLVzNXdVpxd2VUVTJhc3hjRUpPT2RfV0h3Zl83cnB0OGpaUlBNU2o2dW5UNw?oc=5",
+          "published": "Wed, 23 Dec 2026 02:55:33 GMT"
+        },
+        {
+          "title": "創見、矽格 四檔剽悍 - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HQXVSbGdJeUNYdTVReG5jYmpKSmxQSDFJazk3MW43VEFtVllVYjFYRlJQSTNsalFheC1KY1ZPejZlUHp4dzVEQkloQnF0TjBTeXpBY2ZxM0hGd9IBX0FVX3lxTFByVnh5cGtIaHNBVi12TkZFZE12V01nMVl5S3B2Z01rUVNXS2l4M081dU02eGQtemRWSVFyejZKbXhpYURZa2xEY3BkQ21GN0VpMUs5VEpJeWFMZm92R1pV?oc=5",
+          "published": "Tue, 22 Dec 2026 15:44:48 GMT"
+        }
+      ],
       "factors": {
         "below_ma": 0.0,
-        "near_main_support": 0.524,
-        "not_overextended": 0.034,
+        "near_main_support": 0.622,
+        "not_overextended": 0.039,
         "margin_reduction": 1.0,
         "forward_pe_vs_peers": 0.185,
         "pricing_power": 0.4,
         "competitiveness": 0.6,
         "news_reliability": 0.6
       },
-      "score": 0.4118,
+      "score": 0.4219,
       "rank": 3,
       "ma": {
-        "5": 276.9,
-        "10": 251.25,
-        "20": 244.275,
-        "60": 255.958,
-        "120": 266.421,
-        "240": 265.39
+        "5": 266.7,
+        "10": 244.3,
+        "20": 241.175,
+        "60": 255.842,
+        "120": 266.079,
+        "240": 264.921
       },
       "below_ma": [],
       "sharp_drop": false,
-      "drop_pct": 21.21,
-      "dist_to_support_pct": 7.14,
+      "drop_pct": 31.28,
+      "dist_to_support_pct": 5.67,
       "support": 272.085,
-      "ret_60d": 1.92,
+      "ret_60d": 1.05,
       "margin_change": -1012.0,
       "margin_change_pct": -25.38,
       "group": "台股_記憶體"
@@ -1127,89 +1464,59 @@
       "ticker": "AIQ",
       "name": "Global X AI ETF",
       "google": "https://www.google.com/search?q=Global%20X%20AI%20ETF%20%E8%82%A1%E7%A5%A8",
-      "price": 58.97,
+      "price": 59.22,
       "change_pct": null,
       "currency": "USD",
       "forward_pe": null,
       "pricing_power": 0,
       "competitiveness": 0,
       "news_reliability": 3,
-      "news": [],
+      "news": [
+        {
+          "title": "Global X 人工智能與創新科技主動型ETF - 基本 - ETF - MoneyDJ",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XbzRVRWtFZDl4TUdfU1I4SzF0aFg3RFBxbUx1LUJLOElzdWVQTndGcExJUmUwTERkWWRnX25rTzhaMDFIX2tIbHFtS29LRjdrX2tqdXBLWXdPbV9qeUx6SFlHUlJ0V1BkVmt4aFdpNDJoQWlm?oc=5",
+          "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "【即時新聞】AI晶片出口管制恐拖累經濟成長，Global X機器人與人工智慧ETF(BOTZ)受矚目-川爺講美股 - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd3RWZzlhWmozakFIUWJ1YWZ5OXljcnpQa28tb2diMV9wTTZMbmNqU3ViNmRteV93NElTczF2OEJ0VGFZdVN0dWM4ZURSaDhIbjg4MEttcWNNRUdkR0MxZUFDOTdLbExGNUtUd3NJWUFzc2FfcEJTUXVuUkhrc3JEY1BqMA?oc=5",
+          "published": "Wed, 23 Dec 2026 11:06:57 GMT"
+        },
+        {
+          "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnVBY096dDZCOGFwWmlsVXJIYUlDRG9STGNNcl9qd2JzQ1ZobkVkVF95ejJadURIS3JZX3dqZGNqQUFKQW1EYWVxYklzMXVSQi14TUd4YkJleEhXcmIxZ0ZUMWFscEhMeFN3TVQwR3ZFbTZJZU1LMXpURGcxVWNNOFpGOGxJZGVyUmpkQW9VS2lwVmhwdjVya2lkd0duOUlYQ1RNWUFSTXZ3Uk52bVREOVJlc1FaOVc5RlhhcnBJbndGZw?oc=5",
+          "published": "Wed, 23 Dec 2026 12:00:00 GMT"
+        }
+      ],
       "factors": {
         "below_ma": 0.167,
-        "near_main_support": 0.449,
-        "not_overextended": 0.768,
+        "near_main_support": 0.418,
+        "not_overextended": 0.747,
         "margin_reduction": 0.0,
         "forward_pe_vs_peers": 0.5,
         "pricing_power": 0.0,
         "competitiveness": 0.0,
         "news_reliability": 0.6
       },
-      "score": 0.2216,
+      "score": 0.2175,
       "rank": 2,
       "ma": {
-        "5": 58.322,
-        "10": 56.787,
-        "20": 56.354,
-        "60": 59.801,
-        "120": 61.208,
-        "240": 58.216
+        "5": 58.372,
+        "10": 56.812,
+        "20": 56.366,
+        "60": 59.805,
+        "120": 61.21,
+        "240": 58.217
       },
       "below_ma": [
         60,
         120
       ],
       "sharp_drop": false,
-      "drop_pct": 7.83,
-      "dist_to_support_pct": 8.27,
+      "drop_pct": 8.28,
+      "dist_to_support_pct": 8.73,
       "support": 54.466,
-      "ret_60d": -9.35,
-      "margin_change": null,
-      "margin_change_pct": null,
-      "group": "美股_主動式ETF"
-    },
-    {
-      "ticker": "ARKK",
-      "name": "ARK Innovation ETF",
-      "google": "https://www.google.com/search?q=ARK%20Innovation%20ETF%20%E8%82%A1%E7%A5%A8",
-      "price": 76.23,
-      "change_pct": null,
-      "currency": "USD",
-      "forward_pe": null,
-      "pricing_power": 0,
-      "competitiveness": 0,
-      "news_reliability": 3,
-      "news": [],
-      "factors": {
-        "below_ma": 0.25,
-        "near_main_support": 0.505,
-        "not_overextended": 0.697,
-        "margin_reduction": 0.0,
-        "forward_pe_vs_peers": 0.5,
-        "pricing_power": 0.0,
-        "competitiveness": 0.0,
-        "news_reliability": 0.6
-      },
-      "score": 0.2403,
-      "rank": 1,
-      "ma": {
-        "5": 75.288,
-        "10": 72.518,
-        "20": 71.868,
-        "60": 78.247,
-        "120": 79.895,
-        "240": 77.56
-      },
-      "below_ma": [
-        60,
-        120,
-        240
-      ],
-      "sharp_drop": false,
-      "drop_pct": 9.78,
-      "dist_to_support_pct": 7.43,
-      "support": 70.956,
-      "ret_60d": -14.78,
+      "ret_60d": -8.96,
       "margin_change": null,
       "margin_change_pct": null,
       "group": "美股_主動式ETF"
@@ -1225,10 +1532,26 @@
       "pricing_power": 5,
       "competitiveness": 5,
       "news_reliability": 5,
-      "news": [],
+      "news": [
+        {
+          "title": "台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 產業 - 工商時報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5elRFMTVjU1YzNURmQUVtRzZVd0NWN190NkE2M0VWZ053elFuVzFpU3NQc1U5OWFxWmM5Yl9IUEsxS1JJZHpwbFFxQ0xlaEJ4Zm5aT2JvMy1aalVxUzJF?oc=5",
+          "published": "Mon, 21 Dec 2026 10:03:00 GMT"
+        },
+        {
+          "title": "台積內部人買股…看多訊號 - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tWUtzX0U1cnVBV1YwTGhFZF83NlpXUDRuZ2xPQjJ1cVB2bUFFRHJ1NTNQVkpJd25PT1NzVDdWd3d0c2x4eUhTRGNtZ1JQTER1YjM4UTAzYjdqTmx50gFiQVVfeXFMT1ZpVEVPM3ZnZEdQTHRJUUtZWFYwMW4tZTBpcXg4dHVCeWZsTnU1ZlFKNVROVkhaMFZkclpTSjdxVW5MQ2pPSHFVcVNSN2dZMC1lWkZNTzJyMDhZZF9wa1FLLXc?oc=5",
+          "published": "Wed, 23 Dec 2026 18:52:54 GMT"
+        },
+        {
+          "title": "台積電跌破五日線！美晶片管制＋OpenAI大砍硬體支出衝擊 分析師：2000元有撐 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPM0RZQzdCekJRa3RGMzlWanVjWHl6bDMydkVGNGJrVlU0cWNjMTlTYmtheUUxSjVFQkZ5TlFCQzc1cUNmb3ktSXA4YlhJbFNlQjQ1V0J6OGdYWUdXUUVaalExTGppaVRyaDFJZGd3VlVaZnM5T0lhelZTR29EMjJ4UkVUZm9mMW5EWGdKd3R0NFVkc2w0cDNFNXdKYTZqLXp4MUFvSHE5clFoRGdRMjI1Ny1PNUdSN3RWb0x6SEwzR3Y4WTJlVWh3VG5Rcmw0UGtvX251c2RtRkU3ZnJORWlrVWRBYzNFdWIyWkNMcktqRHM2TVlhQVNTT0I1WGt3bGlqM1AxQnBWZDlacnRiT24zQ3dldTBET3lYbExxbW52amVzOVpTTmtCOVRmN0VuREY4TFVkc3dJWXNwNk92b05mZFh0MjhaWjNCdEh5U0VpeTRLa3ROblJFM1BIWlpkOVBuMGFXN2lBTXRaQVFXUU5HSjhSSjdpODBRTTRWby1jTFNyQVU3ZUtqZ1BVbEJiQlkxa1NjcUpkYVM5Q2hSNGNqR0c4a3lDY004ZHp1Y2xiTjNFa0E5UU8tNnlDZHZiRi03dGk4cFVDSEVsRUk4YmllSk5R?oc=5",
+          "published": "Wed, 23 Dec 2026 01:22:17 GMT"
+        }
+      ],
       "factors": {
-        "below_ma": 0.5,
-        "near_main_support": 1.0,
+        "below_ma": 0.333,
+        "near_main_support": 0.761,
         "not_overextended": 1.0,
         "margin_reduction": 0.963,
         "forward_pe_vs_peers": 0.718,
@@ -1236,32 +1559,92 @@
         "competitiveness": 1.0,
         "news_reliability": 1.0
       },
-      "score": 0.8522,
+      "score": 0.795,
       "rank": 1,
       "ma": {
-        "5": 2124.0,
-        "10": 2081.0,
-        "20": 2148.5,
-        "60": 2286.167,
-        "120": 2344.0,
-        "240": 2182.708
+        "5": 2115.0,
+        "10": 2086.5,
+        "20": 2152.75,
+        "60": 2293.0,
+        "120": 2347.667,
+        "240": 2180.396
       },
       "below_ma": [
-        5,
-        10,
         20,
         60,
         120,
         240
       ],
       "sharp_drop": false,
-      "drop_pct": 2.23,
-      "dist_to_support_pct": -0.29,
+      "drop_pct": 7.25,
+      "dist_to_support_pct": 3.58,
       "support": 2070.95,
-      "ret_60d": -16.57,
+      "ret_60d": -13.33,
       "margin_change": -2982.0,
       "margin_change_pct": -9.63,
       "group": "台股_半導體"
+    },
+    {
+      "ticker": "ARKK",
+      "name": "ARK Innovation ETF",
+      "google": "https://www.google.com/search?q=ARK%20Innovation%20ETF%20%E8%82%A1%E7%A5%A8",
+      "price": 76.5,
+      "change_pct": null,
+      "currency": "USD",
+      "forward_pe": null,
+      "pricing_power": 0,
+      "competitiveness": 0,
+      "news_reliability": 3,
+      "news": [
+        {
+          "title": "ARK Innovation UCITS ETF (ARCKL.XC) 持股 - Yahoo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QVjNpc3YzRXQwMzVzQ0VrLXVnd0hQU1lCXzhhSm9lemtCNEpjMHBKSm9FXzJLdE95VUh3YlQtb2pPODUzSGI5dHljQWx1WFdmVUxBNUVYZUJaWGllTUNzUEVTZw?oc=5",
+          "published": "Sat, 19 Dec 2026 21:38:33 GMT"
+        },
+        {
+          "title": "09KBETF數據：股利、報酬率(TRADEGATE:09KB) - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCblQ1VTMwSmNEaGljdEFkTTRvRE5vWFBPMTF4Wll2dXdIN1MzLUhIcmdoRENnSGpickxiWVM0TUVaT2F1NElwaU1VUW95Y21PcXZxLTZTUWxRN29SamdzZHpsVlUwWUotbVE?oc=5",
+          "published": "Sun, 20 Dec 2026 05:35:11 GMT"
+        },
+        {
+          "title": "ARK Innovation UCITS ETF (ARCKL.XC) 表現記錄 - Yahoo 財經",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYWlpJUlpjOVdOa3hJTHhYUmFOU0U3dFlRWGlMSThRemp0OTZTMWhKRTUxRThPUkh0UG83LVhWd1N1QXh0dXZmQTVhMHdJVEd0SXJxQzFtUk9QVFU4QTYzMzIwNGMwNTg?oc=5",
+          "published": "Sat, 19 Dec 2026 10:05:42 GMT"
+        }
+      ],
+      "factors": {
+        "below_ma": 0.25,
+        "near_main_support": 0.479,
+        "not_overextended": 0.678,
+        "margin_reduction": 0.0,
+        "forward_pe_vs_peers": 0.5,
+        "pricing_power": 0.0,
+        "competitiveness": 0.0,
+        "news_reliability": 0.6
+      },
+      "score": 0.2369,
+      "rank": 1,
+      "ma": {
+        "5": 75.342,
+        "10": 72.545,
+        "20": 71.881,
+        "60": 78.252,
+        "120": 79.897,
+        "240": 77.561
+      },
+      "below_ma": [
+        60,
+        120,
+        240
+      ],
+      "sharp_drop": false,
+      "drop_pct": 10.17,
+      "dist_to_support_pct": 7.81,
+      "support": 70.956,
+      "ret_60d": -14.48,
+      "margin_change": null,
+      "margin_change_pct": null,
+      "group": "美股_主動式ETF"
     },
     {
       "ticker": "3034.TW",
@@ -1274,104 +1657,88 @@
       "pricing_power": 3,
       "competitiveness": 4,
       "news_reliability": 4,
-      "news": [],
+      "news": [
+        {
+          "title": "打破「工程師技術強就升主管」的迷思！聯詠科技如何透過「備位人才計畫」，讓國內備位率一年內提升超過２０%？ - 天下學習Cheers快樂工作人",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zVTZ3Z3pzLU9YQWtFZ0wtY1hjaU1BTWhud3IxWTRhcHI3bEplM3Y2dktxVjc3NGpWY044V2hiazFHc19nc0VSZDNaMUhYNXBPdFhxcDhfV3FybTJMbGNfYVJnLU5jZDBlekVr?oc=5",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "《自營商買超28-20》嘉 基(20)、聯 詠(29)、神基(107) - 富聯網",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRS1URWIydkZkbF9vb1JRUE9peGJXX0FqLV9qOGhua2g3YlZpekt0NkJ2UDNydGxabkg2QnZoV1FmeUJ6NnYybXgyNFJpTmZxNThmY1hCdzIxaVdGaGQyU2tHTEsyS2F6MGpPMml6Z08xU2c5ZUw0bU1PTFQxZHFlUkQ1NmhXVzhq?oc=5",
+          "published": "Wed, 23 Dec 2026 08:39:00 GMT"
+        },
+        {
+          "title": "聯詠營收成長，淨利卻下滑，問題出在哪？ - 口袋證券",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44MmkyTnNyNmtYckpVSUNwdDcwVkdtcjd1TWt0QmRabmJVZDllc1puTjRuT2Q5RF9lU055dm9zRnRJLUhmeldsNW16WDRhMVYzOVhUenNjNnF5QkdMOVU5UmJMQlVqUQ?oc=5",
+          "published": "Wed, 04 Nov 2026 08:00:00 GMT"
+        }
+      ],
       "factors": {
-        "below_ma": 0.417,
-        "near_main_support": 0.747,
-        "not_overextended": 1.0,
+        "below_ma": 0.25,
+        "near_main_support": 0.644,
+        "not_overextended": 0.969,
         "margin_reduction": 0.0,
         "forward_pe_vs_peers": 0.783,
         "pricing_power": 0.6,
         "competitiveness": 0.8,
         "news_reliability": 0.8
       },
-      "score": 0.5754,
+      "score": 0.5302,
       "rank": 3,
       "ma": {
-        "5": 440.8,
-        "10": 437.2,
-        "20": 442.75,
-        "60": 496.275,
-        "120": 511.296,
-        "240": 467.694
+        "5": 438.9,
+        "10": 437.25,
+        "20": 442.2,
+        "60": 498.017,
+        "120": 512.125,
+        "240": 467.423
       },
       "below_ma": [
-        5,
-        20,
         60,
         120,
         240
       ],
       "sharp_drop": false,
-      "drop_pct": 2.21,
-      "dist_to_support_pct": 3.8,
+      "drop_pct": 4.22,
+      "dist_to_support_pct": 5.34,
       "support": 422.435,
-      "ret_60d": -18.8,
+      "ret_60d": -18.05,
       "margin_change": 292.0,
       "margin_change_pct": 16.83,
       "group": "台股_半導體"
     },
     {
-      "ticker": "AMD",
-      "name": "AMD",
-      "google": "https://www.google.com/search?q=AMD%20%E8%82%A1%E7%A5%A8",
-      "price": 477.45,
-      "change_pct": null,
-      "currency": "USD",
-      "forward_pe": 27.065346,
-      "pricing_power": 4,
-      "competitiveness": 4,
-      "news_reliability": 5,
-      "news": [],
-      "factors": {
-        "below_ma": 0.25,
-        "near_main_support": 0.959,
-        "not_overextended": 0.653,
-        "margin_reduction": 0.0,
-        "forward_pe_vs_peers": 0.0,
-        "pricing_power": 0.8,
-        "competitiveness": 0.8,
-        "news_reliability": 1.0
-      },
-      "score": 0.4685,
-      "rank": 3,
-      "ma": {
-        "5": 491.372,
-        "10": 454.673,
-        "20": 446.451,
-        "60": 511.678,
-        "120": 511.225,
-        "240": 415.734
-      },
-      "below_ma": [
-        5,
-        60,
-        120
-      ],
-      "sharp_drop": false,
-      "drop_pct": 14.83,
-      "dist_to_support_pct": 0.62,
-      "support": 474.514,
-      "ret_60d": -21.42,
-      "margin_change": null,
-      "margin_change_pct": null,
-      "group": "美股_記憶體與半導體"
-    },
-    {
       "ticker": "0052.TW",
       "name": "富邦科技 (台灣)",
       "google": "https://www.google.com/search?q=%E5%AF%8C%E9%82%A6%E7%A7%91%E6%8A%80%20%28%E5%8F%B0%E7%81%A3%29%20%E8%82%A1%E7%A5%A8",
-      "price": 50.9,
+      "price": 53.0,
       "change_pct": null,
       "currency": "TWD",
       "forward_pe": null,
       "pricing_power": 0,
       "competitiveness": 0,
       "news_reliability": 3,
-      "news": [],
+      "news": [
+        {
+          "title": "0052一年配息幾次？小台積ETF還可以買嗎？配息、成分股一次看－ETF指南 - 商業周刊",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2WnVsTjBIc0tOaVFLbFFWalFIU2s4eFdYTm9sd2pWZVZjZUJkVVdpYkRNejM2V0hOWmZZTi11Vm82NXBwWVcxR1VKZU9DLXhHR0wtQVplYzNDWkhTUTJfN2tQY3lyZw?oc=5",
+          "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "12/8 ETF 三大法人買賣超日榜｜合計買超最多0052(富邦科技)、賣超最多00406A(主動中信台灣收益)-ETF股長 - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkl5MkFMNjk3WFdDY2E1MWZvVnQ0STNjUGNVWEYyOWVTc2VkZjB4RldSLTEwaXkyU1lZel9Rak9oUmNfSHJyak5BckdOcnVCbm1uTFJ0bWNpbVc3SGVjdFlrVkVtaFd3d0NxT3F0UFk2eEZaVUdPaExuRk5uWlRsWA?oc=5",
+          "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "掌握台灣科技成長動能0052 富邦科技ETF聚焦產業龍頭| 理財 - 非凡新聞台",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wWDluRWdHb2JOa0x3OEdhQzVVazFyV2ktcnlvMGNrZXctRHRuakVSQi1nQjBxQm9EMVEwb3hkb0szLXkwS2hKQTZ4X0xsYV9MNC0xM3ZPVERmT1BiTVdB?oc=5",
+          "published": "Thu, 12 Nov 2026 08:00:00 GMT"
+        }
+      ],
       "factors": {
-        "below_ma": 0.5,
-        "near_main_support": 0.547,
+        "below_ma": 0.333,
+        "near_main_support": 0.253,
         "not_overextended": 1.0,
         "margin_reduction": 1.0,
         "forward_pe_vs_peers": 0.5,
@@ -1379,32 +1746,154 @@
         "competitiveness": 0.0,
         "news_reliability": 0.6
       },
-      "score": 0.4597,
+      "score": 0.397,
       "rank": 1,
       "ma": {
-        "5": 51.79,
-        "10": 51.351,
-        "20": 53.086,
-        "60": 58.14,
-        "120": 59.777,
-        "240": 54.854
+        "5": 51.448,
+        "10": 51.561,
+        "20": 53.298,
+        "60": 58.383,
+        "120": 59.881,
+        "240": 54.794
       },
       "below_ma": [
-        5,
-        10,
         20,
         60,
         120,
         240
       ],
       "sharp_drop": false,
-      "drop_pct": 3.48,
-      "dist_to_support_pct": 6.8,
+      "drop_pct": 5.26,
+      "dist_to_support_pct": 11.2,
       "support": 47.66,
-      "ret_60d": -22.17,
+      "ret_60d": -19.02,
       "margin_change": -2232.0,
       "margin_change_pct": -19.94,
       "group": "台韓科技ETF"
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "google": "https://www.google.com/search?q=AMD%20%E8%82%A1%E7%A5%A8",
+      "price": 480.74,
+      "change_pct": null,
+      "currency": "USD",
+      "forward_pe": 27.305231,
+      "pricing_power": 4,
+      "competitiveness": 4,
+      "news_reliability": 5,
+      "news": [
+        {
+          "title": "OpenAI突破輝達「軟體護城河」 讓AMD晶片性價比超車2倍 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPR0tmdXVHbjNXOWl3Nm5pNlVyY2REMjJRdV9ZUDdRYTBtYU1XSU1EQjJZdGVoc2dOVkIxMFl6ejVlVmhVcDhVd1NuXy1HZ3BIbEpieEczQ21LLWh3MmtsQUFfYkdhMElaNTVlZTZrX080TU51cHNCTU1pakRDRnI4YlR5bDFhNEJhWHhvekV6UGpOUHZZNUlEbTFHQWR0SDRRVnN1LTB2alF3akdvMzhPOGxIM3NIWnU1ZW5Od1ZPWHlEODdDQWp2eUtRSEhoNVU2RS1YWU5rRzhwZ19iWE9LOVpwOWFORWx2UTZBYm9PLVJYaC1wWVdyZ1ZnQ25Hd1Vwd0dqMjJndnItX1RLYzJ1bVA2aVFBd2Rsd1J5cFVEaWdody00UGdmb0hIeTJhVVhpdDBwZUJ3dUxIdS1JRl96d2VkYw?oc=5",
+          "published": "Tue, 22 Dec 2026 13:50:03 GMT"
+        },
+        {
+          "title": "輝達跌4％AMD重挫7％ 台指期一度狂瀉873點 台股週三拚力守38000點 - 自由財經",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4MzBlakw5QWxfUjNRcE1uSXR4ZzNQbTdDTWw0YkN5T1ZtcGRudGpGVFRoOEloUTdzd3BYM09MMno0WHJ0ZUw5ZHFBcS1yOHBHRi0yTnlpU0NrdUE0MGVB0gFkQVVfeXFMTi02MTlmMlJtM3B1Q1p0eTc5WXNyQUY5RmFKS1RMVnBERm56dUpiUVRDMldBUGRON1hYN2RBa1lwSzJTTXZHNkQ1ZkNTNTJJbGdjSlBtdVZ2UHBWMU5tUTNocUVJTQ?oc=5",
+          "published": "Tue, 22 Dec 2026 17:05:59 GMT"
+        },
+        {
+          "title": "Linux 7.4支援AMD整合式GPU自動啟用PerfOpt，加快核心重啟時的記憶體搜尋 - iThome",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41TDU5M25LcGVoZHhLSkpTbnFWdnpUZDNVR1ptWEhacEVRTlNnNVJJeUFsVXV5S2NpQVVXZFBtaFY0QnZSVW91VFh0NG5GQQ?oc=5",
+          "published": "Tue, 22 Dec 2026 05:11:24 GMT"
+        }
+      ],
+      "factors": {
+        "below_ma": 0.25,
+        "near_main_support": 0.912,
+        "not_overextended": 0.618,
+        "margin_reduction": 0.0,
+        "forward_pe_vs_peers": 0.0,
+        "pricing_power": 0.8,
+        "competitiveness": 0.8,
+        "news_reliability": 1.0
+      },
+      "score": 0.4621,
+      "rank": 3,
+      "ma": {
+        "5": 492.034,
+        "10": 455.004,
+        "20": 446.617,
+        "60": 511.733,
+        "120": 511.252,
+        "240": 415.747
+      },
+      "below_ma": [
+        5,
+        60,
+        120
+      ],
+      "sharp_drop": false,
+      "drop_pct": 15.63,
+      "dist_to_support_pct": 1.32,
+      "support": 474.514,
+      "ret_60d": -20.87,
+      "margin_change": null,
+      "margin_change_pct": null,
+      "group": "美股_記憶體與半導體"
+    },
+    {
+      "ticker": "2644.T",
+      "name": "Global X Japan Semiconductor ETF",
+      "google": "https://www.google.com/search?q=Global%20X%20Japan%20Semiconductor%20ETF%20%E8%82%A1%E7%A5%A8",
+      "price": 3024.0,
+      "change_pct": null,
+      "currency": "JPY",
+      "forward_pe": null,
+      "pricing_power": 0,
+      "competitiveness": 0,
+      "news_reliability": 3,
+      "news": [
+        {
+          "title": "Global X Japan Semiconductor ETF Shs Thailand Depositary Receipts Repr 1 Sh現金流– SET:JPSEMI24 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YUFMzOE5qYWJBSVpSeEJqUmJqdHRtbFdZelFTRDdBTjBrQWN0cTVicmNHT1lFRGd4YWRnaG1IZjFkNkRTbUxkOWYzRjVOLXVDa1F1OEUwX0tSMzF1NWxnaXUtQ2pyZlRIVFM1bEcyUWVDY1l5WXZYeA?oc=5",
+          "published": "Thu, 17 Dec 2026 22:49:47 GMT"
+        },
+        {
+          "title": "Global X Japan Semiconductor ETF Shs Thailand Depositary Receipts Repr 1 Sh 統計數據– SET:JPSEMI24 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEtaZWxJeHdHVWdkRlNEeXNUTmVvc183SmxkekFjR2lUbjdzcnVYOHB3TzUwQXZOR0wxMERoS0I4dnlZUGhhRW5RZDZ4a1ZldnZFZk0ydEN4cHAyVVFzQkJUaG5USm1nVFAzUERBRHViSV9oQ0h1VDdpS2RtRWdoQ0kwdnhrcDRn?oc=5",
+          "published": "Thu, 17 Dec 2026 15:40:59 GMT"
+        },
+        {
+          "title": "Global X日本半導體ETF-ETF基本資料 - MoneyDJ",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtb0hmUUJ5MnE5NjNSMDQtZEh5VGdJX1ZwSm5zZHZxdjVLVDQ2d0dZcUJma1RMOXdVWDI2REtuVlcwZzVxRmZsNlRmNDAwVXFKR2ZzVFRoN2JfYlQ3RkcxR1A1Ym5vc3hWSS1mQzdUR0JVN3h1SUlZTmdNQQ?oc=5",
+          "published": "Mon, 27 Apr 2026 04:11:40 GMT"
+        }
+      ],
+      "factors": {
+        "below_ma": 0.25,
+        "near_main_support": 0.252,
+        "not_overextended": 0.875,
+        "margin_reduction": 0.0,
+        "forward_pe_vs_peers": 0.5,
+        "pricing_power": 0.0,
+        "competitiveness": 0.0,
+        "news_reliability": 0.6
+      },
+      "score": 0.224,
+      "rank": 1,
+      "ma": {
+        "5": 3001.8,
+        "10": 2978.1,
+        "20": 2950.1,
+        "60": 3408.733,
+        "120": 3805.792,
+        "240": 3647.779
+      },
+      "below_ma": [
+        60,
+        120,
+        240
+      ],
+      "sharp_drop": false,
+      "drop_pct": 3.46,
+      "dist_to_support_pct": 11.22,
+      "support": 2718.91,
+      "ret_60d": -23.69,
+      "margin_change": null,
+      "margin_change_pct": null,
+      "group": "日本_AI半導體ETF"
     },
     {
       "ticker": "8299.TWO",
@@ -1417,7 +1906,23 @@
       "pricing_power": 3,
       "competitiveness": 4,
       "news_reliability": 4,
-      "news": [],
+      "news": [
+        {
+          "title": "不只賣SSD！群聯搶攻後量子資安商機 國際大廠已展開測試、再拓IP授權新財源 - 鏡報",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5taTNzWndlMExMX280Ny1VekpGcXg1M2loZ1hzcXNjQmpYaWtMbnVMOTAtSEhfYnpQWl82aGNOMzVwUXNwbWMzWkRFQ0JreXFCSGg4?oc=5",
+          "published": "Mon, 21 Dec 2026 06:39:00 GMT"
+        },
+        {
+          "title": "群聯、華邦電還能買？ 郭哲榮喊「弱中透強」 看好記憶體等4族群8檔 - 工商時報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RN2FyQ1dUdFNWYlR4RTZqMFBpYVBBM2tmWFlrWmRac0ZKMVRLTnBjV2JWYnZUVWNJeWVFaWNLV0ZObU5SWm5FLVFNQ21yNVF2OWNlcEtyOUw4alB5MjJj?oc=5",
+          "published": "Tue, 22 Dec 2026 07:04:00 GMT"
+        },
+        {
+          "title": "SSD 價格鬆動、DRAM 仍搶貨！記憶體股逆勢走強 宜鼎觸漲停、群聯戰月線 - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIa1g3VUlCdDdVRjRyTGpWRTh4emFnVkxJOFRxTmxHekRZa2pMUExlSU5YRm80REZ1LVh2THAxaGhpNEpfclpLcUFvakhMaGxrMDRpTkVEUVhRUdIBX0FVX3lxTE1Ca3VUUXRvX011Z2ZFWnJGN2RSQUZrQ05SeU5zZGRMNDNaZU9vcG1sTzE3ZmpJSzVsT0ZIRzh1NU1weWJVWlB0NmFUdWtvVHBYTUxVb0p0Z05IdUlLTFQ0?oc=5",
+          "published": "Mon, 21 Dec 2026 08:00:00 GMT"
+        }
+      ],
       "factors": {
         "below_ma": 0.333,
         "near_main_support": 0.0,
@@ -1432,11 +1937,11 @@
       "rank": 4,
       "ma": {
         "5": 1551.0,
-        "10": 1543.5,
-        "20": 1631.5,
-        "60": 1749.417,
-        "120": 1883.417,
-        "240": 1957.292
+        "10": 1552.0,
+        "20": 1627.75,
+        "60": 1758.833,
+        "120": 1889.333,
+        "240": 1956.25
       },
       "below_ma": [
         20,
@@ -1445,93 +1950,61 @@
         240
       ],
       "sharp_drop": false,
-      "drop_pct": 0.0,
-      "dist_to_support_pct": 21.84,
+      "drop_pct": 12.68,
+      "dist_to_support_pct": 24.96,
       "support": 1280.4,
-      "ret_60d": -26.24,
+      "ret_60d": -24.71,
       "margin_change": -115.0,
       "margin_change_pct": -1.6,
       "group": "台股_記憶體"
     },
     {
-      "ticker": "2644.T",
-      "name": "Global X Japan Semiconductor ETF",
-      "google": "https://www.google.com/search?q=Global%20X%20Japan%20Semiconductor%20ETF%20%E8%82%A1%E7%A5%A8",
-      "price": 2960.0,
-      "change_pct": null,
-      "currency": "JPY",
-      "forward_pe": null,
-      "pricing_power": 0,
-      "competitiveness": 0,
-      "news_reliability": 3,
-      "news": [],
-      "factors": {
-        "below_ma": 0.417,
-        "near_main_support": 0.409,
-        "not_overextended": 0.99,
-        "margin_reduction": 0.0,
-        "forward_pe_vs_peers": 0.5,
-        "pricing_power": 0.0,
-        "competitiveness": 0.0,
-        "news_reliability": 0.6
-      },
-      "score": 0.2787,
-      "rank": 1,
-      "ma": {
-        "5": 3017.4,
-        "10": 2964.2,
-        "20": 2953.85,
-        "60": 3392.017,
-        "120": 3788.583,
-        "240": 3649.5
-      },
-      "below_ma": [
-        5,
-        10,
-        60,
-        120,
-        240
-      ],
-      "sharp_drop": false,
-      "drop_pct": 2.71,
-      "dist_to_support_pct": 8.87,
-      "support": 2718.91,
-      "ret_60d": -26.86,
-      "margin_change": null,
-      "margin_change_pct": null,
-      "group": "日本_AI半導體ETF"
-    },
-    {
       "ticker": "MU",
       "name": "Micron 美光",
       "google": "https://www.google.com/search?q=Micron%20%E7%BE%8E%E5%85%89%20%E8%82%A1%E7%A5%A8",
-      "price": 772.644,
+      "price": 770.98,
       "change_pct": null,
       "currency": "USD",
-      "forward_pe": 3.7554197,
+      "forward_pe": 3.7478166,
       "pricing_power": 3,
       "competitiveness": 4,
       "news_reliability": 5,
-      "news": [],
+      "news": [
+        {
+          "title": "Micron 美光宣布投資 250 億美元在紐約州設 HBM 先進封裝廠，2028 年先啟動試產 - XFastest News",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPTHlIN0xjb2lvcldGVEQ4RTZIZUZBTUFyT0xtemEtS0JseVNxZTRaQTNYY0pTVE41cFFfWDdVSTRZNUh1dklSWWZoR1R0aWlFVVAtQ2VjMTltZ3pUTEYxU0VYVzdmVUVBUkdQa25FaTBTMkpTRW9pRWd3QkJTMlRaSzliYUk1NE9ZTFhMdHhRZEt0eVp4cmtNRE04Tl9RekxMR0JtbEpxdHJVdTV6N3NWa25BZ1B0d1J1bXhhU3lIdmo1V2tiZ1RUV24zRW15YkRYRURtdHpCa011SGNHcjZSWHE3Z3VsUHNkSE5PYjl5M0dFN1BYXy1kT3RXWnJTSmFDV3d4R1M5WDl5Qm45TElCY0k5Q0M4VmY3ZU1aS3FoMUh0RmtYVEp6OTFMQVpWNDFSMFBfNVVTYWxwZ2xQRVBxNnRQNEJ5OXBaNW5VRnJVTXJacFhy?oc=5",
+          "published": "Fri, 18 Dec 2026 07:45:16 GMT"
+        },
+        {
+          "title": "蘋果結盟美光砸85億美元採購美製晶片 專供自研5G數據機 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNVHU0ZHhWWmttamdyLTZ2a1FDbHE1RjF6ZU43Zmd5N2RTSHBlR0thTjZnU2Z6WlJBYk5fUzVXeFM5UmF3Z3dsazhFVy1tOXk4TjJENG53SHkwdzNuaU5GblU3UkRKQlpmWFBVX2huV1NRUC1TOTVnejhxLTFWTFVPdXQ2ZlhQVmtrRzQzcDh6YV9kd2ZXdS1sNXE2ekxLVGowTlNDRXJpbDFvZFdQekNsT3VXSWoyS1BZRkxEajZTZUNlMVBPczdhdmhSRE41bW5tRjR5eGQwb19HOGhSQ2lXcUVnellXSldONXh5SVhpYklPbFZ1aU11a3BQZ2xmNlBBR3R5UndjdzJFc21Ucmt0Z0xnOGVtZS12Y2F3elVTbFdHeVE0SnQxRElURnllMmFqWGRweXhSNDVsbEpPLWFZRC1yeFdBd1VDWGZISzJkdktXSzJHNndCRllOVzIyVkh2MXhGLXduaGhzaXNmMHVzUEdsdXZRdw?oc=5",
+          "published": "Thu, 17 Dec 2026 00:08:25 GMT"
+        },
+        {
+          "title": "美光示警出口管制和中國需求疲弱，記憶體晶片市場承壓 - TechNews 科技新報",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzJFYW53cHJqbDdlWlFqMXJmWWFjUnpuaUI4czd5VjQ0SlVmQTBuN2pKUDNudWdHTEs2a0VRN2JvbGx6Q3d0N2xjT1VZN0dfRThwYzBGTXdaLXl5Snd6dzVHS3ZuVU03ZHFfYkFocXVXVm8wYk5mTGFKb2h6Y0xQS0EtY2xvWnBOTzlhYlV3ekpwYjRUVXROd0Vjbw?oc=5",
+          "published": "Fri, 18 Dec 2026 04:32:41 GMT"
+        }
+      ],
       "factors": {
         "below_ma": 0.333,
         "near_main_support": 0.0,
-        "not_overextended": 0.7,
+        "not_overextended": 0.712,
         "margin_reduction": 0.0,
         "forward_pe_vs_peers": 1.0,
         "pricing_power": 0.6,
         "competitiveness": 0.8,
         "news_reliability": 1.0
       },
-      "score": 0.5117,
+      "score": 0.5122,
       "rank": 2,
       "ma": {
-        "5": 808.141,
-        "10": 772.922,
-        "20": 729.01,
-        "60": 828.347,
-        "120": 886.3,
-        "240": 737.977
+        "5": 807.79,
+        "10": 772.746,
+        "20": 728.923,
+        "60": 828.318,
+        "120": 886.286,
+        "240": 737.969
       },
       "below_ma": [
         5,
@@ -1540,10 +2013,10 @@
         120
       ],
       "sharp_drop": false,
-      "drop_pct": 3.97,
-      "dist_to_support_pct": 21.37,
+      "drop_pct": 3.73,
+      "dist_to_support_pct": 21.09,
       "support": 636.698,
-      "ret_60d": -27.45,
+      "ret_60d": -27.61,
       "margin_change": null,
       "margin_change_pct": null,
       "group": "美股_記憶體與半導體"
@@ -1555,61 +2028,153 @@
       "price": 3510.0,
       "change_pct": null,
       "currency": "TWD",
-      "forward_pe": 22.693697,
+      "forward_pe": 22.694197,
       "pricing_power": 4,
       "competitiveness": 5,
       "news_reliability": 5,
-      "news": [],
+      "news": [
+        {
+          "title": "野村看好聯發科卻砍目標價800元背後原因跟TPU出貨有關- 證券 - 工商時報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Pd294b0E1ZHFmanB4T3cyVm51R25NRzFXZ04yQ3RRUVI4TFJ3U3dJVGthenZqQ2tnMnRNaHZPZmZYT1VrcmdYYmdPdXR0WkJYck1iZDlSdkZpZGlEX1pz?oc=5",
+          "published": "Mon, 21 Dec 2026 06:49:00 GMT"
+        },
+        {
+          "title": "昨天追高今1張最慘虧掉40萬元！聯發科盤中跌逾6% 分析師：別接刀 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQdURVbXlXLS04NmljUWZrUkhHTk43VktyaEJseDlwY29PNlRLbTV4bVp5N3Z4R2pWMGttdFRwNnFWNnhUbExReXJHMnA3anluaURDVV9lWVhIdVVIcHBuQzhwQmJJX1d0T1FNXzZ0UjJGMmVGNDUxN19hWWhVbDBGVGNCSGN5RWdFNkZ5WGVyYU1mZlFOekthZm8xOVpFVEkzTnZ4cXE2UW9WckUwdzhROG8zLVJJaEFudFpzVHo1c2x2aGZVYng1b2hYcmI2LW9tWjdUdzNUWlJYa3NmbnhzRHhwdTJsQVpIT2p5LVF1ZmZBanNFSWxxTzQ2SnRObnhsT3lMeEFaVm1PRjV4bHJ0bDRkdUgtTzB1U2dNY1BqYUVLOE1XbnJUZUFhWldVTHlyeWZMWmZ1TWJ4Q19fYmRlRDA4N2tNdFREQ3FxV2VKSERpNHNUQ1kzR0EwUzlWODRwcThmLWJoMVFxQ1RuWmRwT3VMckdobnhDdS1wTGd6Z293OUNoVTZQTThWTEZvTlNWM2tDSmRBNlpsV3BXN3NJRmVjYndvdw?oc=5",
+          "published": "Wed, 23 Dec 2026 04:03:36 GMT"
+        },
+        {
+          "title": "聯發科明年有望發公司債 後續再評估永續債 - 自由財經",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wRE0zVWtjN0pKdEN1NUZIZ0tTRllzX0ZaQ1VXMktIcWt0V1c5SjRZOUxDQ3VPQW56Nll3OTNMYWgwekF5elpCVkU5YmdZei15UjRSTmpETVpjV0tlSEVR0gFkQVVfeXFMTUh5YTdXdUxfY1ZLU2lYZ1ZiNVZDZGdja2stYjBPQVk5NkRCYWdnRmdnWndGVGp0SU52OHJOT0g0NGd0MnpWUFFlZ3JtRGpNZ1h3ODJkUjlCQ3FpaGpiQS1YMWVUUA?oc=5",
+          "published": "Wed, 23 Dec 2026 06:42:39 GMT"
+        }
+      ],
       "factors": {
-        "below_ma": 0.417,
-        "near_main_support": 1.0,
-        "not_overextended": 1.0,
+        "below_ma": 0.167,
+        "near_main_support": 0.633,
+        "not_overextended": 0.991,
         "margin_reduction": 1.0,
         "forward_pe_vs_peers": 0.212,
         "pricing_power": 0.8,
         "competitiveness": 1.0,
         "news_reliability": 1.0
       },
-      "score": 0.7351,
+      "score": 0.648,
       "rank": 2,
       "ma": {
         "5": 3662.0,
-        "10": 3590.5,
-        "20": 3716.0,
-        "60": 4002.5,
-        "120": 4042.75,
-        "240": 3286.458
+        "10": 3600.0,
+        "20": 3722.75,
+        "60": 4032.083,
+        "120": 4049.625,
+        "240": 3277.604
       },
       "below_ma": [
-        5,
-        10,
-        20,
         60,
         120
       ],
       "sharp_drop": false,
-      "drop_pct": 0.0,
-      "dist_to_support_pct": -0.73,
+      "drop_pct": 11.18,
+      "dist_to_support_pct": 5.5,
       "support": 3535.65,
-      "ret_60d": -28.51,
+      "ret_60d": -29.42,
       "margin_change": -1410.0,
       "margin_change_pct": -11.82,
       "group": "台股_半導體"
     },
     {
+      "ticker": "00982A.TW",
+      "name": "群益台灣精選強棒(主動)",
+      "google": "https://www.google.com/search?q=%E7%BE%A4%E7%9B%8A%E5%8F%B0%E7%81%A3%E7%B2%BE%E9%81%B8%E5%BC%B7%E6%A3%92%28%E4%B8%BB%E5%8B%95%29%20%E8%82%A1%E7%A5%A8",
+      "price": 15.84,
+      "change_pct": null,
+      "currency": "TWD",
+      "forward_pe": null,
+      "pricing_power": 0,
+      "competitiveness": 0,
+      "news_reliability": 3,
+      "news": [
+        {
+          "title": "群益台灣精選強棒主動式ETF基金 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaTNoeEUxbzZPcEtYXy1Mb09rZnhMOG41eTBOZGNNc2tObGxvM3JGdkxCTWdaTC1VX2F0aDdwM2Z4d1J3aHBvaTdaV3Z6djlBOEZRYl82OWZoWk9YbTdfOGlHY1g3aVh6cExRTXRUUk1wRkpybzlnMHM0NzBnYnBReVZaMU1NSXo0bTc4Z0Z3SHZYcjByTDloTm8zYVpnMHQ2RWkxMEh2dGY5aUZSV181ZC1kS1JDcHQ4YWNFb0pZOGZkTjMwMzBWMkJ4cWVNemFIY2tONlNNWHZtTklWaDBwQUx4WHB2cXZuQmJac3kzOHhRck1YRnhVLURKcmNyNGwxcEZkag?oc=5",
+          "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "主動群益台灣強棒-ETF基本資料 - MoneyDJ理財網",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HMFNsQlpiR2tEVWVsR0pMXzBOallSMHRtS1NFQjVHUm13SDROdWJqWkhJcWJkU0o2OWp0bTB1bWpqWVZwN0xsOWlLT216dExVQm9tSm13ejJSS3lfeHFPUzdteFlTNmZTam1XbDNodEdSVDFKdzZvdGZBMWdYdw?oc=5",
+          "published": "Sat, 16 May 2026 07:39:15 GMT"
+        },
+        {
+          "title": "12/2 00878(國泰永續高股息) 持股異動｜刪除 2 檔-ETF股長 - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMmtlenNKeGMwdC1EN2I3eDBnRHAtLWNHRFJwZ1BVblJKa3hDZERPVXdhbmhXRU51U1NvUEZrOE5wT3FWXzFKUGx1c041dENhczNDWDVMQkI5MGJwNmZQNG1DWjFxc2NlNElxLVZHakJmckp6b2VrYmdlUFRPYXpKeg?oc=5",
+          "published": "Wed, 16 Dec 2026 10:53:50 GMT"
+        }
+      ],
+      "factors": {
+        "below_ma": 0.333,
+        "near_main_support": 1.0,
+        "not_overextended": 1.0,
+        "margin_reduction": 0.954,
+        "forward_pe_vs_peers": 0.5,
+        "pricing_power": 0.0,
+        "competitiveness": 0.0,
+        "news_reliability": 0.6
+      },
+      "score": 0.4648,
+      "rank": 1,
+      "ma": {
+        "5": 15.518,
+        "10": 15.608,
+        "20": 16.071,
+        "60": 19.176,
+        "120": 20.87,
+        "240": 19.818
+      },
+      "below_ma": [
+        20,
+        60,
+        120,
+        240
+      ],
+      "sharp_drop": false,
+      "drop_pct": 6.38,
+      "dist_to_support_pct": -8.72,
+      "support": 17.353,
+      "ret_60d": -31.31,
+      "margin_change": -1184.0,
+      "margin_change_pct": -9.54,
+      "group": "台股_主動式ETF"
+    },
+    {
       "ticker": "EWY",
       "name": "iShares 韓國 ETF",
       "google": "https://www.google.com/search?q=iShares%20%E9%9F%93%E5%9C%8B%20ETF%20%E8%82%A1%E7%A5%A8",
-      "price": 125.8,
+      "price": 126.91,
       "change_pct": null,
       "currency": "USD",
       "forward_pe": null,
       "pricing_power": 0,
       "competitiveness": 0,
       "news_reliability": 3,
-      "news": [],
+      "news": [
+        {
+          "title": "Ishares Msci South Korea ETF Shs Cert Deposito Arg Repr 0.02 Shs的員工人數– BCBA:EWY - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjJneElyZTFLRlFWc0Z6aWZzYVlMa29vZzVVUV9IVU54cnZWVExQSUpTMThFazU4djdTOV9TMmFzSVJ4dl9CRHNMVmN3TW5fdVF1MjExOWJVZV9tblozci1VbDVGNWlNdFdBT1lZWXF0QkZuOGcwRDhPSkFuRDhvaU1PaHE5NWMzc2VEZExnVzIzNW9aaHRoeXl4SzFiUQ?oc=5",
+          "published": "Thu, 17 Dec 2026 08:42:28 GMT"
+        },
+        {
+          "title": "MSCI韓國指數ETF-iShares(EWY)股價、新聞、報價和圖表 - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRUx1aExxV1hhV3NKZnN6U1dxRkJybWw2cU9wY1daenMzbWt5SjdTelVaQ3Y4UW5RaXB1VGs0OVJjN2NTbTN0T1VmSjREY0VYVEVCMlR4QmJ1Zk1rV2lXTmZMYWpWaVpKYlNhT25RSjM0TVdJVEE0bkpaOTdvWGdlVVVJdXk3T0VFMXlIT01iX1hSTFQ0U0FvdHlFYzM1eGltbGVkaXdDcGVhX1Y4THpMcVR4SkN2MHpocVpCWWtNd0tzUXppRjY0WEM1Mm9BTUxNUHRhVklXUW55ZGRBd0dkeXp4cnN2ZkYxeWk2MU5tTENGVHI2TUM1N1pBc1h0TUU2LWxvc2NOTXNCR3ZSLTFVU0J3XzlDZzI3a1V1Z0ZYWk5IbkpKY2ZRdkE4WlM?oc=5",
+          "published": "Thu, 17 Dec 2026 11:37:30 GMT"
+        },
+        {
+          "title": "韓國央行年底再升息25基點至3.25% 上修GDP並示警通膨恐促明年續升息 - CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ZmVBdGVSVl84Z0pQeHBlSC1uWEhLZXAwYTVNazhUTW9UUmZ1T2FBLXlrTnVKcmx6VFhQQXcwOFktNEdUZXpVdXNLVmVKRzR0TDRtWVI5N2Q?oc=5",
+          "published": "Wed, 25 Nov 2026 08:00:00 GMT"
+        }
+      ],
       "factors": {
-        "below_ma": 0.5,
+        "below_ma": 0.417,
         "near_main_support": 1.0,
         "not_overextended": 1.0,
         "margin_reduction": 0.0,
@@ -1618,18 +2183,17 @@
         "competitiveness": 0.0,
         "news_reliability": 0.6
       },
-      "score": 0.355,
+      "score": 0.3383,
       "rank": 2,
       "ma": {
-        "5": 126.18,
-        "10": 132.587,
-        "20": 137.883,
-        "60": 150.487,
-        "120": 162.988,
-        "240": 158.22
+        "5": 126.402,
+        "10": 132.698,
+        "20": 137.938,
+        "60": 150.506,
+        "120": 162.998,
+        "240": 158.224
       },
       "below_ma": [
-        5,
         10,
         20,
         60,
@@ -1637,62 +2201,13 @@
         240
       ],
       "sharp_drop": false,
-      "drop_pct": 5.43,
-      "dist_to_support_pct": -1.49,
+      "drop_pct": 6.36,
+      "dist_to_support_pct": -0.62,
       "support": 127.7,
-      "ret_60d": -32.76,
+      "ret_60d": -32.17,
       "margin_change": null,
       "margin_change_pct": null,
       "group": "台韓科技ETF"
-    },
-    {
-      "ticker": "000660.KS",
-      "name": "SK海力士 SK Hynix",
-      "google": "https://www.google.com/search?q=SK%E6%B5%B7%E5%8A%9B%E5%A3%AB%20SK%20Hynix%20%E8%82%A1%E7%A5%A8",
-      "price": 1177000.0,
-      "change_pct": null,
-      "currency": "KRW",
-      "forward_pe": 2.2099504,
-      "pricing_power": 4,
-      "competitiveness": 5,
-      "news_reliability": 4,
-      "news": [],
-      "factors": {
-        "below_ma": 0.5,
-        "near_main_support": 0.521,
-        "not_overextended": 1.0,
-        "margin_reduction": 0.0,
-        "forward_pe_vs_peers": 0.542,
-        "pricing_power": 0.8,
-        "competitiveness": 1.0,
-        "news_reliability": 0.8
-      },
-      "score": 0.5934,
-      "rank": 2,
-      "ma": {
-        "5": 1211000.0,
-        "10": 1201000.0,
-        "20": 1214200.0,
-        "60": 1311766.667,
-        "120": 1543216.667,
-        "240": 1441400.0
-      },
-      "below_ma": [
-        5,
-        10,
-        20,
-        60,
-        120,
-        240
-      ],
-      "sharp_drop": false,
-      "drop_pct": 0.09,
-      "dist_to_support_pct": 7.19,
-      "support": 1098040.0,
-      "ret_60d": -33.31,
-      "margin_change": null,
-      "margin_change_pct": null,
-      "group": "韓股_半導體"
     }
   ]
 }
